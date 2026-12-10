@@ -1,0 +1,71 @@
+model: glm-5.3-flash
+label:
+  en_US: GLM 5.3 Flash
+model_type: llm
+features:
+- agent-thought
+- tool-call
+- multi-tool-call
+- stream-tool-call
+- structured-output
+model_properties:
+  mode: chat
+  context_size: 1048576
+parameter_rules:
+- name: temperature
+  use_template: temperature
+- name: top_p
+  use_template: top_p
+- name: max_tokens
+  use_template: max_tokens
+  default: 4096
+  min: 1
+  max: 65536
+- name: response_format
+  label:
+    en_US: Response format
+  type: string
+  help:
+    en_US: Choose text, json_object, or json_schema.
+  required: false
+  options:
+  - text
+  - json_object
+  - json_schema
+- name: json_schema
+  use_template: json_schema
+- name: fallback_model
+  label:
+    en_US: Fallback model
+  type: string
+  help:
+    en_US: Optional secondary X-APIKEY model tried if the primary model fails with
+      429 or 5xx before streaming begins.
+  required: false
+  options:
+  - deepseek-v4.1-flash-1017
+  - gpt-6.2-sol
+  - gpt-6.2-astra
+  - gpt-6-luna
+  - gpt-6.1-terra
+  - gpt-6.1-sol
+  - gpt-6-astra
+  - qwen3.8-flash
+  - minimax-m3.1-flash
+  - hy4-flash
+- name: max_retries
+  label:
+    en_US: Max retries
+  type: int
+  help:
+    en_US: Retries per model on 429, 5xx, or connection errors before failing over
+      or raising an error.
+  required: false
+  default: 1
+  min: 0
+  max: 3
+pricing:
+  input: '0.0194'
+  output: '0.0972'
+  unit: '0.000001'
+  currency: USD

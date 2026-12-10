@@ -1,0 +1,13 @@
+[project]
+name = "dify-plugin-x-apikey"
+version = "0.0.1"
+description = "Unified OpenAI-compatible LLM and text embedding provider for X-APIKEY (x-apikey.com) with live-synced pricing, cache-aware metering, fallback failover, and bounded retries."
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.12"
+dependencies = [
+    "dify-plugin==0.11.1",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

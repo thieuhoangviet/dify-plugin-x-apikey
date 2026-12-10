@@ -1,0 +1,114 @@
+provider: x_apikey
+label:
+  en_US: X-APIKEY
+description:
+  en_US: Unified OpenAI-compatible LLM and text embedding gateway for X-APIKEY (x-apikey.com) with live-synced model pricing, cache-aware metering, fallback model failover, and bounded retries.
+icon_small:
+  en_US: icon.png
+icon_large:
+  en_US: icon.png
+background: "#0B1220"
+help:
+  title:
+    en_US: Get your Pay-As-You-Go API key from X-APIKEY
+  url:
+    en_US: https://x-apikey.com
+supported_model_types:
+  - llm
+  - text-embedding
+configurate_methods:
+  - predefined-model
+  - customizable-model
+provider_credential_schema:
+  credential_form_schemas:
+    - variable: api_key
+      label:
+        en_US: API Key
+      type: secret-input
+      required: true
+      placeholder:
+        en_US: Enter your X-APIKEY API key
+model_credential_schema:
+  model:
+    label:
+      en_US: Model Name
+    placeholder:
+      en_US: Enter an X-APIKEY model ID (e.g. deepseek-v4.1-flash-1017 or text-embedding-3-small)
+  credential_form_schemas:
+    - variable: api_key
+      label:
+        en_US: API Key
+      type: secret-input
+      required: true
+      placeholder:
+        en_US: Enter your X-APIKEY API key
+    - variable: mode
+      label:
+        en_US: Completion mode
+      type: select
+      required: false
+      default: chat
+      options:
+        - value: chat
+          label:
+            en_US: Chat
+        - value: completion
+          label:
+            en_US: Completion
+    - variable: context_size
+      label:
+        en_US: Context size
+      type: text-input
+      required: true
+      default: "128000"
+      placeholder:
+        en_US: Model context window (e.g. 1048576 for chat, 8192 for embedding)
+    - variable: max_tokens_to_sample
+      label:
+        en_US: Max output tokens
+      type: text-input
+      required: false
+      default: "8192"
+      placeholder:
+        en_US: Maximum completion tokens for LLM requests
+    - variable: function_calling_type
+      label:
+        en_US: Function calling
+      type: select
+      required: false
+      default: tool_call
+      options:
+        - value: tool_call
+          label:
+            en_US: Tool Call
+        - value: no_call
+          label:
+            en_US: Not Supported
+    - variable: vision_support
+      label:
+        en_US: Vision support
+      type: select
+      required: false
+      default: not_support
+      options:
+        - value: support
+          label:
+            en_US: Supported
+        - value: not_support
+          label:
+            en_US: Not Supported
+models:
+  llm:
+    position: models/llm/_position.yaml
+    predefined:
+      - models/llm/*.yaml
+  text_embedding:
+    position: models/text_embedding/_position.yaml
+    predefined:
+      - models/text_embedding/*.yaml
+extra:
+  python:
+    provider_source: provider/x_apikey.py
+    model_sources:
+      - models/llm/llm.py
+      - models/text_embedding/text_embedding.py

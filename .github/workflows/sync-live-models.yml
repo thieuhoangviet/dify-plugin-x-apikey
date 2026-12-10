@@ -1,0 +1,46 @@
+name: Sync Live X-APIKEY Models
+
+on:
+  schedule:
+    - cron: "50 */6 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: sync-live-xapikey-models
+  cancel-in-progress: true
+
+jobs:
+  sync-models:
+    name: Sync Live Models & Pricing from x-apikey.com
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install dependencies
+        run: python -m pip install --quiet pyyaml
+
+      - name: Sync live models and pricing
+        run: python scripts/sync_live_models.py
+
+      - name: Commit and push if catalog changed
+        run: |
+          if [ -n "$(git status --porcelain models/ README.md)" ]; then
+            git config user.name "thieuhoangviet"
+            git config user.email "91253307+thieuhoangviet@users.noreply.github.com"
+            git add models/ README.md
+            git commit -m "chore(models): auto-sync live models and pricing from x-apikey.com"
+            git push
+          else
+            echo "Catalog is already up to date."
+          fi

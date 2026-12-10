@@ -1,0 +1,261 @@
+{
+  "gateway_base_url": "https://api.x-apikey.com/v1",
+  "usd_exchange_rate": 26000,
+  "credit_vnd": 1000,
+  "models": {
+    "deepseek-v4.1-flash-1017": {
+      "modality": "chat",
+      "model_type": "Text",
+      "context_length": 1048576,
+      "input_vnd_per_million": 374,
+      "output_vnd_per_million": 1498,
+      "cache_read_vnd_per_million": 125,
+      "cache_write_vnd_per_million": 0,
+      "supported_endpoints": [
+        "/v1/chat/completions",
+        "/v1/messages",
+        "/v1/responses"
+      ]
+    },
+    "glm-5.3-flash": {
+      "modality": "chat",
+      "model_type": "Text",
+      "context_length": 1048576,
+      "input_vnd_per_million": 505,
+      "output_vnd_per_million": 2527,
+      "cache_read_vnd_per_million": 253,
+      "cache_write_vnd_per_million": 0,
+      "supported_endpoints": [
+        "/v1/chat/completions",
+        "/v1/messages",
+        "/v1/responses"
+      ]
+    },
+    "gpt-2.6-flare": {
+      "modality": "image",
+      "model_type": "Image",
+      "context_length": 8000,
+      "input_vnd_per_million": null,
+      "output_vnd_per_million": null,
+      "cache_read_vnd_per_million": null,
+      "cache_write_vnd_per_million": null,
+      "supported_endpoints": [
+        "/v1/images/generations",
+        "/v1/images/edits"
+      ]
+    },
+    "gpt-2.6-flare-4k": {
+      "modality": "image",
+      "model_type": "Image",
+      "context_length": 8000,
+      "input_vnd_per_million": null,
+      "output_vnd_per_million": null,
+      "cache_read_vnd_per_million": null,
+      "cache_write_vnd_per_million": null,
+      "supported_endpoints": [
+        "/v1/images/generations",
+        "/v1/images/edits"
+      ]
+    },
+    "gpt-2.6-sunburst": {
+      "modality": "image",
+      "model_type": "Image",
+      "context_length": 8000,
+      "input_vnd_per_million": null,
+      "output_vnd_per_million": null,
+      "cache_read_vnd_per_million": null,
+      "cache_write_vnd_per_million": null,
+      "supported_endpoints": [
+        "/v1/images/generations",
+        "/v1/images/edits"
+      ]
+    },
+    "gpt-2.6-sunburst-4k": {
+      "modality": "image",
+      "model_type": "Image",
+      "context_length": 8000,
+      "input_vnd_per_million": null,
+      "output_vnd_per_million": null,
+      "cache_read_vnd_per_million": null,
+      "cache_write_vnd_per_million": null,
+      "supported_endpoints": [
+        "/v1/images/generations",
+        "/v1/images/edits"
+      ]
+    },
+    "gpt-6-astra": {
+      "modality": "chat",
+      "model_type": "Text",
+      "context_length": 1048576,
+      "input_vnd_per_million": 7020,
+      "output_vnd_per_million": 35100,
+      "cache_read_vnd_per_million": 1755,
+      "cache_write_vnd_per_million": 8775,
+      "supported_endpoints": [
+        "/v1/chat/completions",
+        "/v1/messages",
+        "/v1/responses"
+      ]
+    },
+    "gpt-6-luna": {
+      "modality": "chat",
+      "model_type": "Text",
+      "context_length": 1048576,
+      "input_vnd_per_million": 390,
+      "output_vnd_per_million": 1950,
+      "cache_read_vnd_per_million": 98,
+      "cache_write_vnd_per_million": 488,
+      "supported_endpoints": [
+        "/v1/chat/completions",
+        "/v1/messages",
+        "/v1/responses"
+      ]
+    },
+    "gpt-6.1-sol": {
+      "modality": "chat",
+      "model_type": "Text",
+      "context_length": 1048576,
+      "input_vnd_per_million": 2340,
+      "output_vnd_per_million": 11700,
+      "cache_read_vnd_per_million": 585,
+      "cache_write_vnd_per_million": 0,
+      "supported_endpoints": [
+        "/v1/chat/completions",
+        "/v1/messages",
+        "/v1/responses"
+      ]
+    },
+    "gpt-6.1-terra": {
+      "modality": "chat",
+      "model_type": "Text",
+      "context_length": 1048576,
+      "input_vnd_per_million": 1170,
+      "output_vnd_per_million": 5850,
+      "cache_read_vnd_per_million": 293,
+      "cache_write_vnd_per_million": 1463,
+      "supported_endpoints": [
+        "/v1/chat/completions",
+        "/v1/messages",
+        "/v1/responses"
+      ]
+    },
+    "gpt-6.2-astra": {
+      "modality": "chat",
+      "model_type": "Text",
+      "context_length": 1048576,
+      "input_vnd_per_million": 5850,
+      "output_vnd_per_million": 29250,
+      "cache_read_vnd_per_million": 1463,
+      "cache_write_vnd_per_million": 7313,
+      "supported_endpoints": [
+        "/v1/chat/completions",
+        "/v1/messages",
+        "/v1/responses"
+      ]
+    },
+    "gpt-6.2-sol": {
+      "modality": "chat",
+      "model_type": "Text",
+      "context_length": 1048576,
+      "input_vnd_per_million": 2340,
+      "output_vnd_per_million": 11700,
+      "cache_read_vnd_per_million": 585,
+      "cache_write_vnd_per_million": 2925,
+      "supported_endpoints": [
+        "/v1/chat/completions",
+        "/v1/messages",
+        "/v1/responses"
+      ]
+    },
+    "hy4-flash": {
+      "modality": "chat",
+      "model_type": "Text",
+      "context_length": 1048576,
+      "input_vnd_per_million": 390,
+      "output_vnd_per_million": 2340,
+      "cache_read_vnd_per_million": 156,
+      "cache_write_vnd_per_million": 0,
+      "supported_endpoints": [
+        "/v1/chat/completions",
+        "/v1/messages",
+        "/v1/responses"
+      ]
+    },
+    "jev-1.13": {
+      "modality": "decisions",
+      "model_type": "Decisions",
+      "context_length": 64000,
+      "input_vnd_per_million": 1092,
+      "output_vnd_per_million": 0,
+      "cache_read_vnd_per_million": 0,
+      "cache_write_vnd_per_million": 0,
+      "supported_endpoints": [
+        "/v1/systemone"
+      ]
+    },
+    "jev-1.14": {
+      "modality": "decisions",
+      "model_type": "Decisions",
+      "context_length": 64000,
+      "input_vnd_per_million": 1092,
+      "output_vnd_per_million": 0,
+      "cache_read_vnd_per_million": 0,
+      "cache_write_vnd_per_million": 0,
+      "supported_endpoints": [
+        "/v1/systemone"
+      ]
+    },
+    "minimax-m3.1-flash": {
+      "modality": "chat",
+      "model_type": "Text",
+      "context_length": 1048576,
+      "input_vnd_per_million": 468,
+      "output_vnd_per_million": 2340,
+      "cache_read_vnd_per_million": 234,
+      "cache_write_vnd_per_million": 0,
+      "supported_endpoints": [
+        "/v1/chat/completions",
+        "/v1/messages",
+        "/v1/responses"
+      ]
+    },
+    "qwen3.8-flash": {
+      "modality": "chat",
+      "model_type": "Text",
+      "context_length": 1048576,
+      "input_vnd_per_million": 452,
+      "output_vnd_per_million": 2262,
+      "cache_read_vnd_per_million": 226,
+      "cache_write_vnd_per_million": 0,
+      "supported_endpoints": [
+        "/v1/chat/completions",
+        "/v1/messages",
+        "/v1/responses"
+      ]
+    },
+    "text-embedding-3-large": {
+      "modality": "embedding",
+      "model_type": "Embedding",
+      "context_length": 8192,
+      "input_vnd_per_million": 2600,
+      "output_vnd_per_million": 0,
+      "cache_read_vnd_per_million": 0,
+      "cache_write_vnd_per_million": 0,
+      "supported_endpoints": [
+        "/v1/embeddings"
+      ]
+    },
+    "text-embedding-3-small": {
+      "modality": "embedding",
+      "model_type": "Embedding",
+      "context_length": 8192,
+      "input_vnd_per_million": 338,
+      "output_vnd_per_million": 0,
+      "cache_read_vnd_per_million": 0,
+      "cache_write_vnd_per_million": 0,
+      "supported_endpoints": [
+        "/v1/embeddings"
+      ]
+    }
+  }
+}
