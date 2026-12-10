@@ -59,45 +59,31 @@ Select `text-embedding-3-small` or `text-embedding-3-large` in your Dify Knowled
 ## Live Model & Pricing Catalog
 
 <!-- LIVE_XAPIKEY_CATALOG_START -->
-**Live Sync (UTC):** `2026-12-10T03:25:07Z` · **Gateway Base URL:** `https://api.x-apikey.com/v1`  
-**Billing Policy:** Self-serve Pay-As-You-Go starting from ~$1 USD (1 credit = 1,000 VND), no monthly lock-in, 100% auto-refund on upstream failure.  
-**Exchange Reference:** `1 credit = 1,000 VND` · `1 USD ≈ 26,000 VND`
+**Gateway Base URL:** `https://api.x-apikey.com/v1` · **Exchange Reference:** `1 credit = 1,000 VND` · `1 USD ≈ 26,000 VND`  
+**Billing Model:** Self-serve Pay-As-You-Go starting from ~$1 USD (`1 credit = 1,000 VND`), no monthly lock-in, 100% auto-refund on upstream error.
 
-### Active Token-Metered Models (Chat / Embedding / Decision)
+### Predefined LLM Models (11)
 
-| Model ID | Category | Vendor | Context | Input ($/1M) | Output ($/1M) | Cache Read ($/1M) | Input (VND/1M) | Output (VND/1M) |
-| :--- | :--- | :--- | ---: | ---: | ---: | ---: | ---: | ---: |
-| `deepseek-v4.1-flash-1017` | chat | DeepSeek | 1,048,576 | $0.0144 | $0.0576 | $0.0048 | 374 | 1,498 |
-| `glm-5.3-flash` | chat | Zhipu | 1,048,576 | $0.0194 | $0.0972 | $0.0097 | 505 | 2,527 |
-| `gpt-6-astra` | chat | OpenAI | 1,048,576 | $0.2700 | $1.3500 | $0.0675 | 7,020 | 35,100 |
-| `gpt-6-luna` | chat | OpenAI | 1,048,576 | $0.0150 | $0.0750 | $0.0038 | 390 | 1,950 |
-| `gpt-6.1-sol` | chat | OpenAI | 1,048,576 | $0.0900 | $0.4500 | $0.0225 | 2,340 | 11,700 |
-| `gpt-6.1-terra` | chat | OpenAI | 1,048,576 | $0.0450 | $0.2250 | $0.0113 | 1,170 | 5,850 |
-| `gpt-6.2-astra` | chat | OpenAI | 1,048,576 | $0.2250 | $1.1250 | $0.0563 | 5,850 | 29,250 |
-| `gpt-6.2-sol` | chat | OpenAI | 1,048,576 | $0.0900 | $0.4500 | $0.0225 | 2,340 | 11,700 |
-| `hy4-flash` | chat | Tencent | 1,048,576 | $0.0150 | $0.0900 | $0.0060 | 390 | 2,340 |
-| `jev-1.13` | decision | Jev | 64,000 | $0.0420 | $0.0000 | $0.0000 | 1,092 | 0 |
-| `jev-1.14` | decision | Jev | 64,000 | $0.0420 | $0.0000 | $0.0000 | 1,092 | 0 |
-| `minimax-m3.1-flash` | chat | MiniMax | 1,048,576 | $0.0180 | $0.0900 | $0.0090 | 468 | 2,340 |
-| `qwen3.8-flash` | chat | Alibaba | 1,048,576 | $0.0174 | $0.0870 | $0.0087 | 452 | 2,262 |
-| `text-embedding-3-large` | embedding | OpenAI | 8,192 | $0.1000 | $0.0000 | $0.0000 | 2,600 | 0 |
-| `text-embedding-3-small` | embedding | OpenAI | 8,192 | $0.0130 | $0.0000 | $0.0000 | 338 | 0 |
+| Model ID | Context | Input ($/1M) | Output ($/1M) | Cache Read ($/1M) | Input (VND/1M) | Output (VND/1M) |
+| :--- | ---: | ---: | ---: | ---: | ---: | ---: |
+| `deepseek-v4.1-flash-1017` | 1,048,576 | $0.0144 | $0.0576 | $0.0048 | 374 | 1,498 |
+| `gpt-6.2-sol` | 1,048,576 | $0.09 | $0.45 | $0.0225 | 2,340 | 11,700 |
+| `gpt-6.2-astra` | 1,048,576 | $0.225 | $1.125 | $0.0563 | 5,850 | 29,250 |
+| `gpt-6-luna` | 1,048,576 | $0.015 | $0.075 | $0.0038 | 390 | 1,950 |
+| `gpt-6.1-terra` | 1,048,576 | $0.045 | $0.225 | $0.0113 | 1,170 | 5,850 |
+| `gpt-6.1-sol` | 1,048,576 | $0.09 | $0.45 | $0.0225 | 2,340 | 11,700 |
+| `gpt-6-astra` | 1,048,576 | $0.27 | $1.35 | $0.0675 | 7,020 | 35,100 |
+| `glm-5.3-flash` | 1,048,576 | $0.0194 | $0.0972 | $0.0097 | 505 | 2,527 |
+| `qwen3.8-flash` | 1,048,576 | $0.0174 | $0.087 | $0.0087 | 452 | 2,262 |
+| `minimax-m3.1-flash` | 1,048,576 | $0.018 | $0.09 | $0.009 | 468 | 2,340 |
+| `hy4-flash` | 1,048,576 | $0.015 | $0.09 | $0.006 | 390 | 2,340 |
 
-### Active Per-Request Image Models
+### Predefined Text Embedding Models (2)
 
-| Model ID | Vendor | 4K | Price ($/req) | Price (VND/req) |
-| :--- | :--- | :---: | ---: | ---: |
-| `gpt-2.6-flare` | OpenAI | Standard | $0.0035 | 90 |
-| `gpt-2.6-flare-4k` | OpenAI | Yes | $0.0073 | 190 |
-| `gpt-2.6-sunburst` | OpenAI | Standard | $0.0042 | 110 |
-| `gpt-2.6-sunburst-4k` | OpenAI | Yes | $0.0081 | 210 |
-
-### Unified Multimodal Capabilities
-
-- **Total Active Models:** `19` (Recommended low-cost chat: `deepseek-v4.1-flash-1017`, 4K image: `gpt-2.6-flare-4k`)
-- **XVoice Studio (`studio` tier):** `6.32 VND/credit` at `https://x-apikey.com/api/xvoice/tts` — enabled: `dialogue`, `dubbing`, `history`, `isolator`, `ivc`, `pronunciation_dictionaries`, `sfx`, `sts`, `stt`, `stt_realtime`, `tts`, `voice_changer`, `voice_design`, `voices`
-- **ComfyUI Cloud Proxy:** `https://api.x-apikey.com/v1/xcomfy` (`0` workflow bundles)
-- **Digital Storefront:** `858` active SKUs across `37` categories
+| Model ID | Context | Input ($/1M) | Input (VND/1M) |
+| :--- | ---: | ---: | ---: |
+| `text-embedding-3-small` | 8,192 | $0.013 | 338 |
+| `text-embedding-3-large` | 8,192 | $0.1 | 2,600 |
 <!-- LIVE_XAPIKEY_CATALOG_END -->
 
 To manually refresh the bundled model definitions from live `https://x-apikey.com/api/pricing` and `https://x-apikey.com/api/status`:
