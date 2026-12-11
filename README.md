@@ -59,31 +59,27 @@ Select `text-embedding-3-small` or `text-embedding-3-large` in your Dify Knowled
 ## Live Model & Pricing Catalog
 
 <!-- LIVE_XAPIKEY_CATALOG_START -->
-**Gateway Base URL:** `https://api.x-apikey.com/v1` · **Exchange Reference:** `1 credit = 1,000 VND` · `1 USD ≈ 26,000 VND`  
+**Gateway Base URL:** `https://api.x-apikey.com/v1` · **Exchange Reference:** `1 credit = 1,000 VND` · `1 USD ≈ 1 VND`  
 **Billing Model:** Self-serve Pay-As-You-Go starting from ~$1 USD (`1 credit = 1,000 VND`), no monthly lock-in, 100% auto-refund on upstream error.
 
-### Predefined LLM Models (11)
+### Predefined LLM Models (7)
 
 | Model ID | Context | Input ($/1M) | Output ($/1M) | Cache Read ($/1M) | Input (VND/1M) | Output (VND/1M) |
 | :--- | ---: | ---: | ---: | ---: | ---: | ---: |
-| `deepseek-v4.1-flash-1017` | 1,048,576 | $0.0144 | $0.0576 | $0.0048 | 374 | 1,498 |
-| `gpt-6.2-sol` | 1,048,576 | $0.09 | $0.45 | $0.0225 | 2,340 | 11,700 |
-| `gpt-6.2-astra` | 1,048,576 | $0.225 | $1.125 | $0.0563 | 5,850 | 29,250 |
-| `gpt-6-luna` | 1,048,576 | $0.015 | $0.075 | $0.0038 | 390 | 1,950 |
-| `gpt-6.1-terra` | 1,048,576 | $0.045 | $0.225 | $0.0113 | 1,170 | 5,850 |
-| `gpt-6.1-sol` | 1,048,576 | $0.09 | $0.45 | $0.0225 | 2,340 | 11,700 |
-| `gpt-6-astra` | 1,048,576 | $0.27 | $1.35 | $0.0675 | 7,020 | 35,100 |
-| `glm-5.3-flash` | 1,048,576 | $0.0194 | $0.0972 | $0.0097 | 505 | 2,527 |
-| `qwen3.8-flash` | 1,048,576 | $0.0174 | $0.087 | $0.0087 | 452 | 2,262 |
-| `minimax-m3.1-flash` | 1,048,576 | $0.018 | $0.09 | $0.009 | 468 | 2,340 |
-| `hy4-flash` | 1,048,576 | $0.015 | $0.09 | $0.006 | 390 | 2,340 |
+| `deepseek-v4.1-flash-1017` | 1,048,576 | $0 | $0 | $0 | 0 | 0 |
+| `gpt-6.2-sol` | 1,048,576 | $0 | $0 | $0 | 0 | 0 |
+| `gpt-6.2-astra` | 1,048,576 | $0 | $0 | $0 | 0 | 0 |
+| `gpt-6-luna` | 1,048,576 | $0 | $0 | $0 | 0 | 0 |
+| `gpt-6.1-terra` | 1,048,576 | $0 | $0 | $0 | 0 | 0 |
+| `gpt-6.1-sol` | 1,048,576 | $0 | $0 | $0 | 0 | 0 |
+| `gpt-6-astra` | 1,048,576 | $0 | $0 | $0 | 0 | 0 |
 
 ### Predefined Text Embedding Models (2)
 
 | Model ID | Context | Input ($/1M) | Input (VND/1M) |
 | :--- | ---: | ---: | ---: |
-| `text-embedding-3-small` | 8,192 | $0.013 | 338 |
-| `text-embedding-3-large` | 8,192 | $0.1 | 2,600 |
+| `text-embedding-3-small` | 8,192 | $0 | 0 |
+| `text-embedding-3-large` | 8,192 | $0 | 0 |
 <!-- LIVE_XAPIKEY_CATALOG_END -->
 
 To manually refresh the bundled model definitions from live `https://x-apikey.com/api/pricing` and `https://x-apikey.com/api/status`:

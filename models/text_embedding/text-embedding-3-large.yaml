@@ -6,6 +6,6 @@ model_properties:
   context_size: 8192
   max_chunks: 16
 pricing:
-  input: '0.1'
+  input: '0'
   unit: '0.000001'
   currency: USD
