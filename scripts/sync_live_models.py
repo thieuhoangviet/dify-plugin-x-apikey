@@ -122,6 +122,31 @@ def format_display_label(model_id: str) -> str:
     return " ".join(formatted)
 
 
+def format_usd(amount: float | int | None) -> str:
+    if not amount:
+        return "0"
+    dec = Decimal(str(amount)).quantize(Decimal("0.0001"), rounding=ROUND_HALF_UP)
+    text = format(dec, "f").rstrip("0").rstrip(".")
+    return text or "0"
+
+
+def resolve_usd_and_vnd(
+    entry: dict[str, Any],
+    usd_key: str,
+    vnd_key: str,
+    exchange_rate: int,
+) -> tuple[str, int]:
+    raw_usd = entry.get(usd_key)
+    raw_vnd = entry.get(vnd_key)
+    if raw_usd is not None:
+        usd_str = format_usd(raw_usd)
+        vnd_int = int(round(float(raw_vnd))) if raw_vnd is not None else int(round(float(raw_usd) * exchange_rate))
+        return usd_str, vnd_int
+    if raw_vnd is not None:
+        return vnd_per_million_to_usd(raw_vnd, exchange_rate), int(round(float(raw_vnd)))
+    return "0", 0
+
+
 def vnd_per_million_to_usd(vnd_amount: float | int | None, exchange_rate: int) -> str:
     if not vnd_amount:
         return "0"
@@ -148,8 +173,8 @@ def build_llm_entity(
     max_output = min(65536, max(8192, context_size // 16))
     fallback_options = [name for name in all_llm_names if name != model_id]
 
-    input_usd = vnd_per_million_to_usd(entry.get("input_vnd_per_million"), exchange_rate)
-    output_usd = vnd_per_million_to_usd(entry.get("output_vnd_per_million"), exchange_rate)
+    input_usd, _ = resolve_usd_and_vnd(entry, "input_usd_per_million", "input_vnd_per_million", exchange_rate)
+    output_usd, _ = resolve_usd_and_vnd(entry, "output_usd_per_million", "output_vnd_per_million", exchange_rate)
 
     return {
         "model": model_id,
@@ -226,7 +251,7 @@ def build_llm_entity(
 def build_embedding_entity(entry: dict[str, Any], exchange_rate: int) -> dict[str, Any]:
     model_id = str(entry["model_name"])
     context_size = int(entry.get("context_length") or 8192)
-    input_usd = vnd_per_million_to_usd(entry.get("input_vnd_per_million"), exchange_rate)
+    input_usd, _ = resolve_usd_and_vnd(entry, "input_usd_per_million", "input_vnd_per_million", exchange_rate)
 
     return {
         "model": model_id,
