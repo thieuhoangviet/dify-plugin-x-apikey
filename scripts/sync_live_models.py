@@ -272,11 +272,11 @@ def render_readme_catalog(
     ]
     for e in llm_entries:
         ctx = f"{int(e.get('context_length') or 0):,}"
-        in_usd = vnd_per_million_to_usd(e.get("input_vnd_per_million"), exchange_rate)
-        out_usd = vnd_per_million_to_usd(e.get("output_vnd_per_million"), exchange_rate)
-        cache_usd = vnd_per_million_to_usd(e.get("cache_read_vnd_per_million"), exchange_rate)
-        in_vnd = f"{int(e.get('input_vnd_per_million') or 0):,}"
-        out_vnd = f"{int(e.get('output_vnd_per_million') or 0):,}"
+        in_usd, in_vnd_num = resolve_usd_and_vnd(e, "input_usd_per_million", "input_vnd_per_million", exchange_rate)
+        out_usd, out_vnd_num = resolve_usd_and_vnd(e, "output_usd_per_million", "output_vnd_per_million", exchange_rate)
+        cache_usd, _ = resolve_usd_and_vnd(e, "cache_read_usd_per_million", "cache_read_vnd_per_million", exchange_rate)
+        in_vnd = f"{in_vnd_num:,}"
+        out_vnd = f"{out_vnd_num:,}"
         lines.append(f"| `{e['model_name']}` | {ctx} | ${in_usd} | ${out_usd} | ${cache_usd} | {in_vnd} | {out_vnd} |")
 
     lines.extend(
@@ -290,19 +290,20 @@ def render_readme_catalog(
     )
     for e in embedding_entries:
         ctx = f"{int(e.get('context_length') or 0):,}"
-        in_usd = vnd_per_million_to_usd(e.get("input_vnd_per_million"), exchange_rate)
-        in_vnd = f"{int(e.get('input_vnd_per_million') or 0):,}"
+        in_usd, in_vnd_num = resolve_usd_and_vnd(e, "input_usd_per_million", "input_vnd_per_million", exchange_rate)
+        in_vnd = f"{in_vnd_num:,}"
         lines.append(f"| `{e['model_name']}` | {ctx} | ${in_usd} | {in_vnd} |")
 
     return "\n".join(lines)
 
 
 def sync_from_payloads(pricing_data: dict[str, Any], status_data: dict[str, Any]) -> bool:
-    exchange_rate = int(
+    raw_rate = float(
         (status_data.get("data") or {}).get("usd_exchange_rate")
         or (status_data.get("data") or {}).get("price")
         or 26000
     )
+    exchange_rate = int(raw_rate) if raw_rate > 100 else 26000
     raw_models = [item for item in (pricing_data.get("data") or []) if isinstance(item, dict) and item.get("model_name")]
 
     by_name = {str(item["model_name"]): item for item in raw_models}
@@ -371,9 +372,13 @@ def sync_from_payloads(pricing_data: dict[str, Any], status_data: dict[str, Any]
                 "modality": str(item.get("modality") or ""),
                 "model_type": str(item.get("model_type") or ""),
                 "context_length": int(item.get("context_length") or 0),
-                "input_vnd_per_million": item.get("input_vnd_per_million"),
-                "output_vnd_per_million": item.get("output_vnd_per_million"),
-                "cache_read_vnd_per_million": item.get("cache_read_vnd_per_million"),
+                "input_usd_per_million": item.get("input_usd_per_million"),
+                "output_usd_per_million": item.get("output_usd_per_million"),
+                "cache_read_usd_per_million": item.get("cache_read_usd_per_million"),
+                "cache_write_usd_per_million": item.get("cache_write_usd_per_million"),
+                "input_vnd_per_million": resolve_usd_and_vnd(item, "input_usd_per_million", "input_vnd_per_million", exchange_rate)[1],
+                "output_vnd_per_million": resolve_usd_and_vnd(item, "output_usd_per_million", "output_vnd_per_million", exchange_rate)[1],
+                "cache_read_vnd_per_million": resolve_usd_and_vnd(item, "cache_read_usd_per_million", "cache_read_vnd_per_million", exchange_rate)[1],
                 "cache_write_vnd_per_million": item.get("cache_write_vnd_per_million"),
                 "supported_endpoints": item.get("supported_endpoints") or [],
             }
