@@ -66,9 +66,10 @@ BANNED_PHRASES = (
 def assert_policy_clean(text: str, label: str = "") -> None:
     normalized = unicodedata.normalize("NFC", text).replace("Đ", "đ").lower()
     hits = []
+    sep_pat = r"[\s\-_/.+|\\,:;~·•]+"
     for phrase in BANNED_PHRASES:
-        tokens = [re.escape(tok) for tok in re.split(r"[\s\-_/.+|\\,:;~·•]+", phrase.lower()) if tok]
-        pat = rf"(?<![^\W_]){r'[\s\-_/.+|\\,:;~·•]+'.join(tokens)}(?![^\W_])"
+        tokens = [re.escape(tok) for tok in re.split(sep_pat, phrase.lower()) if tok]
+        pat = rf"(?<![^\W_]){sep_pat.join(tokens)}(?![^\W_])"
         if re.search(pat, normalized, flags=re.IGNORECASE | re.UNICODE):
             hits.append(phrase)
     if hits:
