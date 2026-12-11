@@ -61,7 +61,7 @@ parameter_rules:
   min: 0
   max: 3
 pricing:
-  input: '0.045'
-  output: '0.225'
+  input: '0.1'
+  output: '0.5'
   unit: '0.000001'
   currency: USD
