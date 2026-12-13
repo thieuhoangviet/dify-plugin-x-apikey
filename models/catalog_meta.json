@@ -229,6 +229,23 @@
         "/v1/systemone"
       ]
     },
+    "kling-v3.0-pro": {
+      "modality": "video",
+      "model_type": "Video",
+      "context_length": 0,
+      "input_usd_per_million": null,
+      "output_usd_per_million": null,
+      "cache_read_usd_per_million": null,
+      "cache_write_usd_per_million": null,
+      "input_vnd_per_million": 0,
+      "output_vnd_per_million": 0,
+      "cache_read_vnd_per_million": 0,
+      "cache_write_vnd_per_million": null,
+      "supported_endpoints": [
+        "/v1/videos",
+        "/v1/videos/generations"
+      ]
+    },
     "text-embedding-3-large": {
       "modality": "embedding",
       "model_type": "Embedding",
@@ -259,6 +276,40 @@
       "cache_write_vnd_per_million": null,
       "supported_endpoints": [
         "/v1/embeddings"
+      ]
+    },
+    "video-magi-2-hd": {
+      "modality": "video",
+      "model_type": "Video",
+      "context_length": 0,
+      "input_usd_per_million": null,
+      "output_usd_per_million": null,
+      "cache_read_usd_per_million": null,
+      "cache_write_usd_per_million": null,
+      "input_vnd_per_million": 0,
+      "output_vnd_per_million": 0,
+      "cache_read_vnd_per_million": 0,
+      "cache_write_vnd_per_million": null,
+      "supported_endpoints": [
+        "/v1/videos",
+        "/v1/videos/generations"
+      ]
+    },
+    "video-magi-2-ultra-i2v": {
+      "modality": "video",
+      "model_type": "Video",
+      "context_length": 0,
+      "input_usd_per_million": null,
+      "output_usd_per_million": null,
+      "cache_read_usd_per_million": null,
+      "cache_write_usd_per_million": null,
+      "input_vnd_per_million": 0,
+      "output_vnd_per_million": 0,
+      "cache_read_vnd_per_million": 0,
+      "cache_write_vnd_per_million": null,
+      "supported_endpoints": [
+        "/v1/videos",
+        "/v1/videos/generations"
       ]
     }
   }
