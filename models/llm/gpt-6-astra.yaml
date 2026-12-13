@@ -49,6 +49,9 @@ parameter_rules:
   - gpt-6-luna
   - gpt-6.1-terra
   - gpt-6.1-sol
+  - glm-5.3-flash
+  - deepseek-v4.1-flash-uncensored
+  - gpt-6.3-astra
 - name: max_retries
   label:
     en_US: Max retries

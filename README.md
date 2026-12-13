@@ -62,7 +62,7 @@ Select `text-embedding-3-small` or `text-embedding-3-large` in your Dify Knowled
 **Gateway Base URL:** `https://api.x-apikey.com/v1` · **Exchange Reference:** `1 credit = 1,000 VND` · `1 USD ≈ 26,000 VND`  
 **Billing Model:** Self-serve Pay-As-You-Go starting from ~$1 USD (`1 credit = 1,000 VND`), no monthly lock-in, 100% auto-refund on upstream error.
 
-### Predefined LLM Models (7)
+### Predefined LLM Models (10)
 
 | Model ID | Context | Input ($/1M) | Output ($/1M) | Cache Read ($/1M) | Input (VND/1M) | Output (VND/1M) |
 | :--- | ---: | ---: | ---: | ---: | ---: | ---: |
@@ -73,6 +73,9 @@ Select `text-embedding-3-small` or `text-embedding-3-large` in your Dify Knowled
 | `gpt-6.1-terra` | 1,048,576 | $0.1 | $0.5 | $0.005 | 2,600 | 13,000 |
 | `gpt-6.1-sol` | 1,048,576 | $0.2 | $1 | $0.01 | 5,200 | 26,000 |
 | `gpt-6-astra` | 1,048,576 | $1 | $5 | $0.1 | 26,000 | 130,000 |
+| `glm-5.3-flash` | 1,048,576 | $0.06 | $0.2 | $0.0012 | 1,560 | 5,200 |
+| `deepseek-v4.1-flash-uncensored` | 1,048,576 | $0.44 | $1.32 | $0.014 | 11,440 | 34,320 |
+| `gpt-6.3-astra` | 1,048,576 | $0.8 | $4 | $0.04 | 20,800 | 104,000 |
 
 ### Predefined Text Embedding Models (2)
 

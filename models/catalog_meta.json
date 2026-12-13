@@ -21,6 +21,42 @@
         "/v1/responses"
       ]
     },
+    "deepseek-v4.1-flash-uncensored": {
+      "modality": "chat",
+      "model_type": "Text",
+      "context_length": 1048576,
+      "input_usd_per_million": 0.44,
+      "output_usd_per_million": 1.32,
+      "cache_read_usd_per_million": 0.014,
+      "cache_write_usd_per_million": 0,
+      "input_vnd_per_million": 11440,
+      "output_vnd_per_million": 34320,
+      "cache_read_vnd_per_million": 364,
+      "cache_write_vnd_per_million": null,
+      "supported_endpoints": [
+        "/v1/chat/completions",
+        "/v1/messages",
+        "/v1/responses"
+      ]
+    },
+    "glm-5.3-flash": {
+      "modality": "chat",
+      "model_type": "Text",
+      "context_length": 1048576,
+      "input_usd_per_million": 0.06,
+      "output_usd_per_million": 0.2,
+      "cache_read_usd_per_million": 0.0012,
+      "cache_write_usd_per_million": 0,
+      "input_vnd_per_million": 1560,
+      "output_vnd_per_million": 5200,
+      "cache_read_vnd_per_million": 31,
+      "cache_write_vnd_per_million": null,
+      "supported_endpoints": [
+        "/v1/chat/completions",
+        "/v1/messages",
+        "/v1/responses"
+      ]
+    },
     "gpt-2.6-flare": {
       "modality": "image",
       "model_type": "Image",
@@ -197,6 +233,24 @@
         "/v1/responses"
       ]
     },
+    "gpt-6.3-astra": {
+      "modality": "chat",
+      "model_type": "Text",
+      "context_length": 1048576,
+      "input_usd_per_million": 0.8,
+      "output_usd_per_million": 4,
+      "cache_read_usd_per_million": 0.04,
+      "cache_write_usd_per_million": 1,
+      "input_vnd_per_million": 20800,
+      "output_vnd_per_million": 104000,
+      "cache_read_vnd_per_million": 1040,
+      "cache_write_vnd_per_million": null,
+      "supported_endpoints": [
+        "/v1/chat/completions",
+        "/v1/messages",
+        "/v1/responses"
+      ]
+    },
     "jev-1.13": {
       "modality": "decisions",
       "model_type": "Decisions",
@@ -229,23 +283,6 @@
         "/v1/systemone"
       ]
     },
-    "kling-v3.0-pro": {
-      "modality": "video",
-      "model_type": "Video",
-      "context_length": 0,
-      "input_usd_per_million": null,
-      "output_usd_per_million": null,
-      "cache_read_usd_per_million": null,
-      "cache_write_usd_per_million": null,
-      "input_vnd_per_million": 0,
-      "output_vnd_per_million": 0,
-      "cache_read_vnd_per_million": 0,
-      "cache_write_vnd_per_million": null,
-      "supported_endpoints": [
-        "/v1/videos",
-        "/v1/videos/generations"
-      ]
-    },
     "text-embedding-3-large": {
       "modality": "embedding",
       "model_type": "Embedding",
@@ -276,40 +313,6 @@
       "cache_write_vnd_per_million": null,
       "supported_endpoints": [
         "/v1/embeddings"
-      ]
-    },
-    "video-magi-2-hd": {
-      "modality": "video",
-      "model_type": "Video",
-      "context_length": 0,
-      "input_usd_per_million": null,
-      "output_usd_per_million": null,
-      "cache_read_usd_per_million": null,
-      "cache_write_usd_per_million": null,
-      "input_vnd_per_million": 0,
-      "output_vnd_per_million": 0,
-      "cache_read_vnd_per_million": 0,
-      "cache_write_vnd_per_million": null,
-      "supported_endpoints": [
-        "/v1/videos",
-        "/v1/videos/generations"
-      ]
-    },
-    "video-magi-2-ultra-i2v": {
-      "modality": "video",
-      "model_type": "Video",
-      "context_length": 0,
-      "input_usd_per_million": null,
-      "output_usd_per_million": null,
-      "cache_read_usd_per_million": null,
-      "cache_write_usd_per_million": null,
-      "input_vnd_per_million": 0,
-      "output_vnd_per_million": 0,
-      "cache_read_vnd_per_million": 0,
-      "cache_write_vnd_per_million": null,
-      "supported_endpoints": [
-        "/v1/videos",
-        "/v1/videos/generations"
       ]
     }
   }
