@@ -70,7 +70,7 @@ parameter_rules:
   min: 0
   max: 3
 pricing:
-  input: '0.05'
-  output: '0.2'
+  input: '0.174'
+  output: '0.348'
   unit: '0.000001'
   currency: USD
