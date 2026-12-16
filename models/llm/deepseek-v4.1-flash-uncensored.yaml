@@ -51,6 +51,7 @@ parameter_rules:
   - gpt-6.1-sol
   - gpt-6-astra
   - glm-5.3-flash
+  - hy4-flash
   - gpt-6.3-astra
 - name: max_retries
   label:

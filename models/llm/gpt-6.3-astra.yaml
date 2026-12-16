@@ -51,6 +51,7 @@ parameter_rules:
   - gpt-6.1-sol
   - gpt-6-astra
   - glm-5.3-flash
+  - hy4-flash
   - deepseek-v4.1-flash-uncensored
 - name: max_retries
   label:

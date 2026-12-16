@@ -3,6 +3,22 @@
   "usd_exchange_rate": 26000,
   "credit_vnd": 1000,
   "models": {
+    "ace-music-v1-flash-4m": {
+      "modality": "audio",
+      "model_type": "Music",
+      "context_length": 0,
+      "input_usd_per_million": null,
+      "output_usd_per_million": null,
+      "cache_read_usd_per_million": null,
+      "cache_write_usd_per_million": null,
+      "input_vnd_per_million": 0,
+      "output_vnd_per_million": 0,
+      "cache_read_vnd_per_million": 0,
+      "cache_write_vnd_per_million": null,
+      "supported_endpoints": [
+        "/v1/audio/generations"
+      ]
+    },
     "deepseek-v4.1-flash-1017": {
       "modality": "chat",
       "model_type": "Text",
@@ -37,6 +53,23 @@
         "/v1/chat/completions",
         "/v1/messages",
         "/v1/responses"
+      ]
+    },
+    "flux.2-2k": {
+      "modality": "image",
+      "model_type": "Image",
+      "context_length": 0,
+      "input_usd_per_million": null,
+      "output_usd_per_million": null,
+      "cache_read_usd_per_million": null,
+      "cache_write_usd_per_million": null,
+      "input_vnd_per_million": 0,
+      "output_vnd_per_million": 0,
+      "cache_read_vnd_per_million": 0,
+      "cache_write_vnd_per_million": null,
+      "supported_endpoints": [
+        "/v1/images/generations",
+        "/v1/images/edits"
       ]
     },
     "glm-5.3-flash": {
@@ -251,6 +284,41 @@
         "/v1/responses"
       ]
     },
+    "hy4-flash": {
+      "modality": "chat",
+      "model_type": "Text",
+      "context_length": 1048576,
+      "input_usd_per_million": 0.015,
+      "output_usd_per_million": 0.09,
+      "cache_read_usd_per_million": 0.006,
+      "cache_write_usd_per_million": 0,
+      "input_vnd_per_million": 390,
+      "output_vnd_per_million": 2340,
+      "cache_read_vnd_per_million": 156,
+      "cache_write_vnd_per_million": null,
+      "supported_endpoints": [
+        "/v1/chat/completions",
+        "/v1/messages",
+        "/v1/responses"
+      ]
+    },
+    "ideogram-4.6-4k": {
+      "modality": "image",
+      "model_type": "Image",
+      "context_length": 0,
+      "input_usd_per_million": null,
+      "output_usd_per_million": null,
+      "cache_read_usd_per_million": null,
+      "cache_write_usd_per_million": null,
+      "input_vnd_per_million": 0,
+      "output_vnd_per_million": 0,
+      "cache_read_vnd_per_million": 0,
+      "cache_write_vnd_per_million": null,
+      "supported_endpoints": [
+        "/v1/images/generations",
+        "/v1/images/edits"
+      ]
+    },
     "jev-1.13": {
       "modality": "decisions",
       "model_type": "Decisions",
@@ -283,6 +351,91 @@
         "/v1/systemone"
       ]
     },
+    "ltx-2.5": {
+      "modality": "video",
+      "model_type": "Video",
+      "context_length": 0,
+      "input_usd_per_million": null,
+      "output_usd_per_million": null,
+      "cache_read_usd_per_million": null,
+      "cache_write_usd_per_million": null,
+      "input_vnd_per_million": 0,
+      "output_vnd_per_million": 0,
+      "cache_read_vnd_per_million": 0,
+      "cache_write_vnd_per_million": null,
+      "supported_endpoints": [
+        "/v1/videos",
+        "/v1/videos/generations"
+      ]
+    },
+    "magi-2": {
+      "modality": "video",
+      "model_type": "Video",
+      "context_length": 0,
+      "input_usd_per_million": null,
+      "output_usd_per_million": null,
+      "cache_read_usd_per_million": null,
+      "cache_write_usd_per_million": null,
+      "input_vnd_per_million": 0,
+      "output_vnd_per_million": 0,
+      "cache_read_vnd_per_million": 0,
+      "cache_write_vnd_per_million": null,
+      "supported_endpoints": [
+        "/v1/videos",
+        "/v1/videos/generations"
+      ]
+    },
+    "minimax-h3-image-4k": {
+      "modality": "image",
+      "model_type": "Image",
+      "context_length": 0,
+      "input_usd_per_million": null,
+      "output_usd_per_million": null,
+      "cache_read_usd_per_million": null,
+      "cache_write_usd_per_million": null,
+      "input_vnd_per_million": 0,
+      "output_vnd_per_million": 0,
+      "cache_read_vnd_per_million": 0,
+      "cache_write_vnd_per_million": null,
+      "supported_endpoints": [
+        "/v1/images/generations",
+        "/v1/images/edits"
+      ]
+    },
+    "minimax-h3-video-1080p": {
+      "modality": "video",
+      "model_type": "Video",
+      "context_length": 0,
+      "input_usd_per_million": null,
+      "output_usd_per_million": null,
+      "cache_read_usd_per_million": null,
+      "cache_write_usd_per_million": null,
+      "input_vnd_per_million": 0,
+      "output_vnd_per_million": 0,
+      "cache_read_vnd_per_million": 0,
+      "cache_write_vnd_per_million": null,
+      "supported_endpoints": [
+        "/v1/videos",
+        "/v1/videos/generations"
+      ]
+    },
+    "qwen-image-2.1-2k": {
+      "modality": "image",
+      "model_type": "Image",
+      "context_length": 0,
+      "input_usd_per_million": null,
+      "output_usd_per_million": null,
+      "cache_read_usd_per_million": null,
+      "cache_write_usd_per_million": null,
+      "input_vnd_per_million": 0,
+      "output_vnd_per_million": 0,
+      "cache_read_vnd_per_million": 0,
+      "cache_write_vnd_per_million": null,
+      "supported_endpoints": [
+        "/v1/images/generations",
+        "/v1/images/edits"
+      ]
+    },
     "text-embedding-3-large": {
       "modality": "embedding",
       "model_type": "Embedding",
@@ -313,6 +466,135 @@
       "cache_write_vnd_per_million": null,
       "supported_endpoints": [
         "/v1/embeddings"
+      ]
+    },
+    "voxcpm-tts-60s": {
+      "modality": "audio",
+      "model_type": "Audio",
+      "context_length": 0,
+      "input_usd_per_million": null,
+      "output_usd_per_million": null,
+      "cache_read_usd_per_million": null,
+      "cache_write_usd_per_million": null,
+      "input_vnd_per_million": 0,
+      "output_vnd_per_million": 0,
+      "cache_read_vnd_per_million": 0,
+      "cache_write_vnd_per_million": null,
+      "supported_endpoints": [
+        "/v1/audio/speech"
+      ]
+    },
+    "wan-2.2-14b-1080p": {
+      "modality": "video",
+      "model_type": "Video",
+      "context_length": 0,
+      "input_usd_per_million": null,
+      "output_usd_per_million": null,
+      "cache_read_usd_per_million": null,
+      "cache_write_usd_per_million": null,
+      "input_vnd_per_million": 0,
+      "output_vnd_per_million": 0,
+      "cache_read_vnd_per_million": 0,
+      "cache_write_vnd_per_million": null,
+      "supported_endpoints": [
+        "/v1/videos",
+        "/v1/videos/generations"
+      ]
+    },
+    "xmusic-plus": {
+      "modality": "audio",
+      "model_type": "Music",
+      "context_length": 0,
+      "input_usd_per_million": null,
+      "output_usd_per_million": null,
+      "cache_read_usd_per_million": null,
+      "cache_write_usd_per_million": null,
+      "input_vnd_per_million": 0,
+      "output_vnd_per_million": 0,
+      "cache_read_vnd_per_million": 0,
+      "cache_write_vnd_per_million": null,
+      "supported_endpoints": [
+        "/v1/audio/generations"
+      ]
+    },
+    "xmusic-pro": {
+      "modality": "audio",
+      "model_type": "Music",
+      "context_length": 0,
+      "input_usd_per_million": null,
+      "output_usd_per_million": null,
+      "cache_read_usd_per_million": null,
+      "cache_write_usd_per_million": null,
+      "input_vnd_per_million": 0,
+      "output_vnd_per_million": 0,
+      "cache_read_vnd_per_million": 0,
+      "cache_write_vnd_per_million": null,
+      "supported_endpoints": [
+        "/v1/audio/generations"
+      ]
+    },
+    "xvoice-plus": {
+      "modality": "audio",
+      "model_type": "Audio",
+      "context_length": 0,
+      "input_usd_per_million": null,
+      "output_usd_per_million": null,
+      "cache_read_usd_per_million": null,
+      "cache_write_usd_per_million": null,
+      "input_vnd_per_million": 0,
+      "output_vnd_per_million": 0,
+      "cache_read_vnd_per_million": 0,
+      "cache_write_vnd_per_million": null,
+      "supported_endpoints": [
+        "/v1/audio/speech"
+      ]
+    },
+    "xvoice-pro": {
+      "modality": "audio",
+      "model_type": "Audio",
+      "context_length": 0,
+      "input_usd_per_million": null,
+      "output_usd_per_million": null,
+      "cache_read_usd_per_million": null,
+      "cache_write_usd_per_million": null,
+      "input_vnd_per_million": 0,
+      "output_vnd_per_million": 0,
+      "cache_read_vnd_per_million": 0,
+      "cache_write_vnd_per_million": null,
+      "supported_endpoints": [
+        "/v1/audio/speech"
+      ]
+    },
+    "xvoice-pro-flash": {
+      "modality": "audio",
+      "model_type": "Audio",
+      "context_length": 0,
+      "input_usd_per_million": null,
+      "output_usd_per_million": null,
+      "cache_read_usd_per_million": null,
+      "cache_write_usd_per_million": null,
+      "input_vnd_per_million": 0,
+      "output_vnd_per_million": 0,
+      "cache_read_vnd_per_million": 0,
+      "cache_write_vnd_per_million": null,
+      "supported_endpoints": [
+        "/v1/audio/speech"
+      ]
+    },
+    "xvoice-standard": {
+      "modality": "audio",
+      "model_type": "Audio",
+      "context_length": 0,
+      "input_usd_per_million": null,
+      "output_usd_per_million": null,
+      "cache_read_usd_per_million": null,
+      "cache_write_usd_per_million": null,
+      "input_vnd_per_million": 0,
+      "output_vnd_per_million": 0,
+      "cache_read_vnd_per_million": 0,
+      "cache_write_vnd_per_million": null,
+      "supported_endpoints": [
+        "/v1/audio/speech"
       ]
     }
   }
