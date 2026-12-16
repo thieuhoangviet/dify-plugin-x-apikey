@@ -50,9 +50,14 @@ parameter_rules:
   - gpt-6.1-terra
   - gpt-6.1-sol
   - gpt-6-astra
+  - minimax-m3.1-flash
   - hy4-flash
+  - deepseek-v4-pro
+  - deepseek-v4-pro-0813
+  - deepseek-v4.1-flash-1217
   - deepseek-v4.1-flash-uncensored
   - gpt-6.3-astra
+  - mimo-v2.6-pro
 - name: max_retries
   label:
     en_US: Max retries
