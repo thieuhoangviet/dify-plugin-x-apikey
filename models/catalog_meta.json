@@ -93,10 +93,10 @@
         "/v1/responses"
       ]
     },
-    "flux.2-2k": {
-      "modality": "",
-      "model_type": "",
-      "context_length": 0,
+    "f-2-dev-1080p": {
+      "modality": "image",
+      "model_type": "Image",
+      "context_length": 8000,
       "input_usd_per_million": null,
       "output_usd_per_million": null,
       "cache_read_usd_per_million": null,
@@ -105,7 +105,10 @@
       "output_vnd_per_million": 0,
       "cache_read_vnd_per_million": 0,
       "cache_write_vnd_per_million": null,
-      "supported_endpoints": []
+      "supported_endpoints": [
+        "/v1/images/generations",
+        "/v1/images/edits"
+      ]
     },
     "glm-5.3-flash": {
       "modality": "chat",
@@ -354,20 +357,6 @@
         "/v1/responses"
       ]
     },
-    "ideogram-4.6-4k": {
-      "modality": "",
-      "model_type": "",
-      "context_length": 0,
-      "input_usd_per_million": null,
-      "output_usd_per_million": null,
-      "cache_read_usd_per_million": null,
-      "cache_write_usd_per_million": null,
-      "input_vnd_per_million": 0,
-      "output_vnd_per_million": 0,
-      "cache_read_vnd_per_million": 0,
-      "cache_write_vnd_per_million": null,
-      "supported_endpoints": []
-    },
     "jev-1.13": {
       "modality": "decisions",
       "model_type": "Decisions",
@@ -398,6 +387,23 @@
       "cache_write_vnd_per_million": null,
       "supported_endpoints": [
         "/v1/systemone"
+      ]
+    },
+    "jimeng-4.6-4k": {
+      "modality": "image",
+      "model_type": "Image",
+      "context_length": 8000,
+      "input_usd_per_million": null,
+      "output_usd_per_million": null,
+      "cache_read_usd_per_million": null,
+      "cache_write_usd_per_million": null,
+      "input_vnd_per_million": 0,
+      "output_vnd_per_million": 0,
+      "cache_read_vnd_per_million": 0,
+      "cache_write_vnd_per_million": null,
+      "supported_endpoints": [
+        "/v1/images/generations",
+        "/v1/images/edits"
       ]
     },
     "kling-v3.0-pro-1080p": {
@@ -469,20 +475,6 @@
         "/v1/responses"
       ]
     },
-    "minimax-h3-image-4k": {
-      "modality": "",
-      "model_type": "",
-      "context_length": 0,
-      "input_usd_per_million": null,
-      "output_usd_per_million": null,
-      "cache_read_usd_per_million": null,
-      "cache_write_usd_per_million": null,
-      "input_vnd_per_million": 0,
-      "output_vnd_per_million": 0,
-      "cache_read_vnd_per_million": 0,
-      "cache_write_vnd_per_million": null,
-      "supported_endpoints": []
-    },
     "minimax-m3.1-flash": {
       "modality": "chat",
       "model_type": "Text",
@@ -501,10 +493,10 @@
         "/v1/responses"
       ]
     },
-    "qwen-image-2.1-2k": {
-      "modality": "",
-      "model_type": "",
-      "context_length": 0,
+    "qwen-image-3.0-pro-2k": {
+      "modality": "image",
+      "model_type": "Image",
+      "context_length": 8000,
       "input_usd_per_million": null,
       "output_usd_per_million": null,
       "cache_read_usd_per_million": null,
@@ -513,7 +505,27 @@
       "output_vnd_per_million": 0,
       "cache_read_vnd_per_million": 0,
       "cache_write_vnd_per_million": null,
-      "supported_endpoints": []
+      "supported_endpoints": [
+        "/v1/images/generations",
+        "/v1/images/edits"
+      ]
+    },
+    "seedream-v5-pro-2k": {
+      "modality": "image",
+      "model_type": "Image",
+      "context_length": 8000,
+      "input_usd_per_million": null,
+      "output_usd_per_million": null,
+      "cache_read_usd_per_million": null,
+      "cache_write_usd_per_million": null,
+      "input_vnd_per_million": 0,
+      "output_vnd_per_million": 0,
+      "cache_read_vnd_per_million": 0,
+      "cache_write_vnd_per_million": null,
+      "supported_endpoints": [
+        "/v1/images/generations",
+        "/v1/images/edits"
+      ]
     },
     "text-embedding-3-large": {
       "modality": "embedding",
@@ -635,9 +647,9 @@
       "model_type": "Audio",
       "context_length": 0,
       "input_usd_per_million": 23.076923,
-      "output_usd_per_million": null,
-      "cache_read_usd_per_million": null,
-      "cache_write_usd_per_million": null,
+      "output_usd_per_million": 0,
+      "cache_read_usd_per_million": 0,
+      "cache_write_usd_per_million": 0,
       "input_vnd_per_million": 600000,
       "output_vnd_per_million": 0,
       "cache_read_vnd_per_million": 0,
@@ -651,9 +663,9 @@
       "model_type": "Audio",
       "context_length": 0,
       "input_usd_per_million": 969.230769,
-      "output_usd_per_million": null,
-      "cache_read_usd_per_million": null,
-      "cache_write_usd_per_million": null,
+      "output_usd_per_million": 0,
+      "cache_read_usd_per_million": 0,
+      "cache_write_usd_per_million": 0,
       "input_vnd_per_million": 25200000,
       "output_vnd_per_million": 0,
       "cache_read_vnd_per_million": 0,
@@ -667,9 +679,9 @@
       "model_type": "Audio",
       "context_length": 0,
       "input_usd_per_million": 492.307692,
-      "output_usd_per_million": null,
-      "cache_read_usd_per_million": null,
-      "cache_write_usd_per_million": null,
+      "output_usd_per_million": 0,
+      "cache_read_usd_per_million": 0,
+      "cache_write_usd_per_million": 0,
       "input_vnd_per_million": 12800000,
       "output_vnd_per_million": 0,
       "cache_read_vnd_per_million": 0,
@@ -683,9 +695,9 @@
       "model_type": "Audio",
       "context_length": 0,
       "input_usd_per_million": 4.615385,
-      "output_usd_per_million": null,
-      "cache_read_usd_per_million": null,
-      "cache_write_usd_per_million": null,
+      "output_usd_per_million": 0,
+      "cache_read_usd_per_million": 0,
+      "cache_write_usd_per_million": 0,
       "input_vnd_per_million": 120000,
       "output_vnd_per_million": 0,
       "cache_read_vnd_per_million": 0,
