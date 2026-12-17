@@ -77,7 +77,7 @@ def assert_policy_clean(text: str, label: str = "") -> None:
         raise ValueError(f"Policy violation{ctx}: found {len(hits)} banned phrase(s): {hits}")
 
 
-def fetch_json(url: str) -> dict[str, Any]:
+def fetch_json(url: str, retries: int = 3, timeout: float = 35.0) -> dict[str, Any]:
     req = urllib.request.Request(
         url,
         headers={
@@ -85,8 +85,18 @@ def fetch_json(url: str) -> dict[str, Any]:
             "Accept": "application/json",
         },
     )
-    with urllib.request.urlopen(req, timeout=20) as resp:
-        return json.loads(resp.read().decode("utf-8"))
+    last_err: Exception | None = None
+    for attempt in range(retries):
+        try:
+            with urllib.request.urlopen(req, timeout=timeout) as resp:
+                return json.loads(resp.read().decode("utf-8"))
+        except Exception as exc:
+            last_err = exc
+            if attempt + 1 < retries:
+                import time
+                time.sleep(1.5 * (attempt + 1))
+    assert last_err is not None
+    raise last_err
 
 
 def format_display_label(model_id: str) -> str:
