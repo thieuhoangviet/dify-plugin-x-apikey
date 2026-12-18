@@ -55,7 +55,7 @@ parameter_rules:
   - hy4-flash
   - deepseek-v4-pro
   - deepseek-v4-pro-0813
-  - deepseek-v4.1-flash-1217
+  - deepseek-v4.1-flash-1214
   - deepseek-v4.1-flash-uncensored
   - gpt-6.3-astra
 - name: max_retries
@@ -70,7 +70,7 @@ parameter_rules:
   min: 0
   max: 3
 pricing:
-  input: '0.0435'
+  input: '0.174'
   output: '0.348'
   unit: '0.000001'
   currency: USD

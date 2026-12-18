@@ -54,7 +54,7 @@ parameter_rules:
   - hy4-flash
   - deepseek-v4-pro
   - deepseek-v4-pro-0813
-  - deepseek-v4.1-flash-1217
+  - deepseek-v4.1-flash-1214
   - deepseek-v4.1-flash-uncensored
   - gpt-6.3-astra
   - mimo-v2.6-pro
@@ -70,7 +70,7 @@ parameter_rules:
   min: 0
   max: 3
 pricing:
-  input: '0.015'
+  input: '0.06'
   output: '0.2'
   unit: '0.000001'
   currency: USD

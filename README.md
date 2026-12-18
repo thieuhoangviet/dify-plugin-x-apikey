@@ -73,22 +73,22 @@ Select `text-embedding-3-small` or `text-embedding-3-large` in your Dify Knowled
 | `gpt-6.1-terra` | 1,048,576 | $0.1 | $0.5 | $0.005 | 2,600 | 13,000 |
 | `gpt-6.1-sol` | 1,048,576 | $0.2 | $1 | $0.01 | 5,200 | 26,000 |
 | `gpt-6-astra` | 1,048,576 | $1 | $5 | $0.1 | 26,000 | 130,000 |
-| `glm-5.3-flash` | 1,048,576 | $0.015 | $0.2 | $0.012 | 390 | 5,200 |
-| `minimax-m3.1-flash` | 1,048,576 | $0.015 | $0.24 | $0.006 | 390 | 6,240 |
-| `hy4-flash` | 1,048,576 | $0.0035 | $0.0562 | $0.0006 | 91 | 1,461 |
-| `deepseek-v4-pro` | 1,048,576 | $0.132 | $1.584 | $0.0176 | 3,432 | 41,184 |
-| `deepseek-v4-pro-0813` | 1,048,576 | $0.132 | $1.584 | $0.0176 | 3,432 | 41,184 |
-| `deepseek-v4.1-flash-1217` | 1,048,576 | $0.03 | $0.12 | $0.0006 | 780 | 3,120 |
-| `deepseek-v4.1-flash-uncensored` | 1,048,576 | $0.044 | $1.32 | $0.014 | 1,144 | 34,320 |
+| `glm-5.3-flash` | 1,048,576 | $0.06 | $0.2 | $0.012 | 1,560 | 5,200 |
+| `minimax-m3.1-flash` | 1,048,576 | $0.06 | $0.24 | $0.006 | 1,560 | 6,240 |
+| `hy4-flash` | 1,048,576 | $0.014 | $0.0562 | $0.0006 | 364 | 1,461 |
+| `deepseek-v4-pro` | 1,048,576 | $0.528 | $1.584 | $0.0176 | 13,728 | 41,184 |
+| `deepseek-v4-pro-0813` | 1,048,576 | $0.528 | $1.584 | $0.0176 | 13,728 | 41,184 |
+| `deepseek-v4.1-flash-1214` | 1,048,576 | $0.03 | $0.12 | $0.0006 | 780 | 3,120 |
+| `deepseek-v4.1-flash-uncensored` | 1,048,576 | $0.044 | $0.132 | $0.0014 | 1,144 | 3,432 |
 | `gpt-6.3-astra` | 1,048,576 | $0.8 | $4 | $0.04 | 20,800 | 104,000 |
-| `mimo-v2.6-pro` | 1,048,576 | $0.0435 | $0.348 | $0.0014 | 1,131 | 9,048 |
+| `mimo-v2.6-pro` | 1,048,576 | $0.174 | $0.348 | $0.0014 | 4,524 | 9,048 |
 
 ### Predefined Text Embedding Models (2)
 
 | Model ID | Context | Input ($/1M) | Input (VND/1M) |
 | :--- | ---: | ---: | ---: |
-| `text-embedding-3-small` | 8,192 | $0.0013 | 34 |
-| `text-embedding-3-large` | 8,192 | $0.01 | 260 |
+| `text-embedding-3-small` | 8,192 | $0.013 | 338 |
+| `text-embedding-3-large` | 8,192 | $0.1 | 2,600 |
 <!-- LIVE_XAPIKEY_CATALOG_END -->
 
 To manually refresh the bundled model definitions from live `https://x-apikey.com/api/pricing` and `https://x-apikey.com/api/status`:

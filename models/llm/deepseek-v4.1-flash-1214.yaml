@@ -1,6 +1,6 @@
-model: deepseek-v4.1-flash-1217
+model: deepseek-v4.1-flash-1214
 label:
-  en_US: DeepSeek v4.1 Flash 1217
+  en_US: DeepSeek v4.1 Flash 1214
 model_type: llm
 features:
 - agent-thought
