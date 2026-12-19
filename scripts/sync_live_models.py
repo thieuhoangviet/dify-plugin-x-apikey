@@ -298,7 +298,8 @@ def render_readme_catalog(
 ) -> str:
     lines = [
         f"**Gateway Base URL:** `https://api.x-apikey.com/v1` · **Exchange Reference:** `1 credit = 1,000 VND` · `1 USD ≈ {exchange_rate:,} VND`  ",
-        "**Billing Model:** Self-serve Pay-As-You-Go starting from ~$1 USD (`1 credit = 1,000 VND`), no monthly lock-in, 100% auto-refund on upstream error.",
+        "**Billing Model:** Self-serve Pay-As-You-Go starting from ~$1 USD (`1 credit = 1,000 VND`), no monthly lock-in, 100% auto-refund on upstream error.  ",
+        "**Daily Free Token:** Daily check-in at https://x-apikey.com/free-token unlocks quota for `deepseek-v4.1-flash-1017` & `hy4-flash` (100 requests/day, 3,000,000 tokens/model/day, resets 00:00 UTC+7; invite bonus +50 requests and +2,000,000 tokens per successful invite).",
         "",
         f"### Predefined LLM Models ({len(llm_entries)})",
         "",
