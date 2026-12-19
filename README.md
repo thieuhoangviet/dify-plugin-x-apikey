@@ -18,6 +18,7 @@ Official Dify Model Provider plugin for **[X-APIKEY (`https://x-apikey.com`)](ht
 - **Bounded Retries:** Configurable `max_retries` (0–3, default `1`) with `Retry-After` support and bounded exponential backoff (`1s`, `2s`, `4s`) for transient rate limits or connection errors.
 - **Cache-Aware USD Metering:** Computes `LLMUsage.total_price` in USD using live VND/USD rates and discounted cached-read pricing when `prompt_tokens_details.cached_tokens` is returned.
 - **Zero-Cost Credential Verification:** Provider and custom model validation calls `GET https://api.x-apikey.com/v1/models` with zero token spend and refuses mismatched model modalities (such as image or decision models).
+- **Daily Free Token:** Daily check-in at **[https://x-apikey.com/free-token](https://x-apikey.com/free-token)** (solve Captcha) unlocks the daily free token quota for `deepseek-v4.1-flash-1017` and `hy4-flash` — **100 requests/day**, **3,000,000 tokens/model/day** (resets `00:00 UTC+7`); invite friends for `+50 requests` and `+2,000,000 tokens` per successful invite. Paste the auto-issued free-tier credential displayed on that page as your Dify provider credential (`https://api.x-apikey.com/v1`).
 
 ---
 
@@ -60,7 +61,8 @@ Select `text-embedding-3-small` or `text-embedding-3-large` in your Dify Knowled
 
 <!-- LIVE_XAPIKEY_CATALOG_START -->
 **Gateway Base URL:** `https://api.x-apikey.com/v1` · **Exchange Reference:** `1 credit = 1,000 VND` · `1 USD ≈ 26,000 VND`  
-**Billing Model:** Self-serve Pay-As-You-Go starting from ~$1 USD (`1 credit = 1,000 VND`), no monthly lock-in, 100% auto-refund on upstream error.
+**Billing Model:** Self-serve Pay-As-You-Go starting from ~$1 USD (`1 credit = 1,000 VND`), no monthly lock-in, 100% auto-refund on upstream error.  
+**Daily Free Token:** Daily check-in at https://x-apikey.com/free-token unlocks quota for `deepseek-v4.1-flash-1017` & `hy4-flash` (100 requests/day, 3,000,000 tokens/model/day, resets 00:00 UTC+7; invite bonus +50 requests and +2,000,000 tokens per successful invite).
 
 ### Predefined LLM Models (16)
 
