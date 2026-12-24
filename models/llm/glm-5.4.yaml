@@ -57,6 +57,7 @@ parameter_rules:
   - deepseek-v4-pro
   - deepseek-v4-pro-0813
   - deepseek-v4.1-flash-1214
+  - deepseek-v4.1-flash-1214-uncensored
   - deepseek-v4.1-flash-uncensored
   - gpt-6.3-astra
   - hy4
