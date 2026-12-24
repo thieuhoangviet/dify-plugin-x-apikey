@@ -51,13 +51,18 @@ parameter_rules:
   - gpt-6.1-sol
   - gpt-6-astra
   - glm-5.3-flash
+  - qwen3.8-flash
   - minimax-m3.1-flash
   - hy4-flash
   - deepseek-v4-pro
   - deepseek-v4.1-flash-1214
   - deepseek-v4.1-flash-uncensored
+  - glm-5.4
   - gpt-6.3-astra
+  - hy4
   - mimo-v2.6-pro
+  - minimax-m4
+  - qwen4-max
 - name: max_retries
   label:
     en_US: Max retries
@@ -70,7 +75,7 @@ parameter_rules:
   min: 0
   max: 3
 pricing:
-  input: '0.528'
-  output: '1.584'
+  input: '0.33'
+  output: '0.99'
   unit: '0.000001'
   currency: USD

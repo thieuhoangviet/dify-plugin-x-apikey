@@ -64,33 +64,38 @@ Select `text-embedding-3-small` or `text-embedding-3-large` in your Dify Knowled
 **Billing Model:** Self-serve Pay-As-You-Go starting from ~$1 USD (`1 credit = 1,000 VND`), no monthly lock-in, 100% auto-refund on upstream error.  
 **Daily Free Token:** Daily check-in at https://x-apikey.com/free-token unlocks quota for `deepseek-v4.1-flash-1017` & `hy4-flash` (100 requests/day, 3,000,000 tokens/model/day, resets 00:00 UTC+7; invite bonus +50 requests and +2,000,000 tokens per successful invite).
 
-### Predefined LLM Models (16)
+### Predefined LLM Models (21)
 
 | Model ID | Context | Input ($/1M) | Output ($/1M) | Cache Read ($/1M) | Input (VND/1M) | Output (VND/1M) |
 | :--- | ---: | ---: | ---: | ---: | ---: | ---: |
 | `deepseek-v4.1-flash-1017` | 1,048,576 | $0.03 | $0.12 | $0.0006 | 780 | 3,120 |
-| `gpt-6.2-sol` | 1,048,576 | $0.2 | $1 | $0.01 | 5,200 | 26,000 |
-| `gpt-6.2-astra` | 1,048,576 | $0.8 | $4 | $0.04 | 20,800 | 104,000 |
-| `gpt-6-luna` | 1,048,576 | $0.01 | $0.05 | $0.001 | 260 | 1,300 |
-| `gpt-6.1-terra` | 1,048,576 | $0.1 | $0.5 | $0.005 | 2,600 | 13,000 |
-| `gpt-6.1-sol` | 1,048,576 | $0.2 | $1 | $0.01 | 5,200 | 26,000 |
-| `gpt-6-astra` | 1,048,576 | $1 | $5 | $0.1 | 26,000 | 130,000 |
-| `glm-5.3-flash` | 1,048,576 | $0.06 | $0.2 | $0.012 | 1,560 | 5,200 |
-| `minimax-m3.1-flash` | 1,048,576 | $0.06 | $0.24 | $0.006 | 1,560 | 6,240 |
+| `gpt-6.2-sol` | 1,048,576 | $0.12 | $0.6 | $0.006 | 3,120 | 15,600 |
+| `gpt-6.2-astra` | 1,048,576 | $0.32 | $1.6 | $0.016 | 8,320 | 41,600 |
+| `gpt-6-luna` | 1,048,576 | $0.012 | $0.06 | $0.0012 | 312 | 1,560 |
+| `gpt-6.1-terra` | 1,048,576 | $0.06 | $0.3 | $0.003 | 1,560 | 7,800 |
+| `gpt-6.1-sol` | 1,048,576 | $0.12 | $0.6 | $0.006 | 3,120 | 15,600 |
+| `gpt-6-astra` | 1,048,576 | $0.4 | $2 | $0.04 | 10,400 | 52,000 |
+| `glm-5.3-flash` | 1,048,576 | $0.036 | $0.12 | $0.0072 | 936 | 3,120 |
+| `qwen3.8-flash` | 1,048,576 | $0.096 | $0.282 | $0.0096 | 2,496 | 7,332 |
+| `minimax-m3.1-flash` | 1,048,576 | $0.045 | $0.18 | $0.0045 | 1,170 | 4,680 |
 | `hy4-flash` | 1,048,576 | $0.014 | $0.0562 | $0.0006 | 364 | 1,461 |
-| `deepseek-v4-pro` | 1,048,576 | $0.528 | $1.584 | $0.0176 | 13,728 | 41,184 |
-| `deepseek-v4-pro-0813` | 1,048,576 | $0.528 | $1.584 | $0.0176 | 13,728 | 41,184 |
+| `deepseek-v4-pro` | 1,048,576 | $0.33 | $0.99 | $0.011 | 8,580 | 25,740 |
+| `deepseek-v4-pro-0813` | 1,048,576 | $0.33 | $0.99 | $0.011 | 8,580 | 25,740 |
 | `deepseek-v4.1-flash-1214` | 1,048,576 | $0.03 | $0.12 | $0.0006 | 780 | 3,120 |
-| `deepseek-v4.1-flash-uncensored` | 1,048,576 | $0.044 | $0.132 | $0.0014 | 1,144 | 3,432 |
-| `gpt-6.3-astra` | 1,048,576 | $0.8 | $4 | $0.04 | 20,800 | 104,000 |
-| `mimo-v2.6-pro` | 1,048,576 | $0.174 | $0.348 | $0.0014 | 4,524 | 9,048 |
+| `deepseek-v4.1-flash-uncensored` | 1,048,576 | $0.44 | $1.32 | $0.014 | 11,440 | 34,320 |
+| `glm-5.4` | 1,048,576 | $0.14 | $0.44 | $0.026 | 3,640 | 11,440 |
+| `gpt-6.3-astra` | 1,048,576 | $0.32 | $1.6 | $0.016 | 8,320 | 41,600 |
+| `hy4` | 1,048,576 | $0.3336 | $1.0004 | $0.0168 | 8,674 | 26,010 |
+| `mimo-v2.6-pro` | 1,048,576 | $0.1305 | $0.261 | $0.0011 | 3,393 | 6,786 |
+| `minimax-m4` | 1,048,576 | $0.288 | $1.116 | $0.18 | 7,488 | 29,016 |
+| `qwen4-max` | 1,048,576 | $0.15 | $0.45 | $0.0075 | 3,900 | 11,700 |
 
 ### Predefined Text Embedding Models (2)
 
 | Model ID | Context | Input ($/1M) | Input (VND/1M) |
 | :--- | ---: | ---: | ---: |
-| `text-embedding-3-small` | 8,192 | $0.013 | 338 |
-| `text-embedding-3-large` | 8,192 | $0.1 | 2,600 |
+| `text-embedding-3-small` | 8,192 | $0.02 | 520 |
+| `text-embedding-3-large` | 8,192 | $0.13 | 3,380 |
 <!-- LIVE_XAPIKEY_CATALOG_END -->
 
 To manually refresh the bundled model definitions from live `https://x-apikey.com/api/pricing` and `https://x-apikey.com/api/status`:
