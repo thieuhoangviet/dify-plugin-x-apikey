@@ -77,7 +77,7 @@
     },
     "deepseek-v4.1-flash-1214-uncensored": {
       "modality": "chat",
-      "model_type": "",
+      "model_type": "Text",
       "context_length": 1048576,
       "input_usd_per_million": 0.3,
       "output_usd_per_million": 1.2,
@@ -146,9 +146,9 @@
       ]
     },
     "gemini-3.1-flash-image": {
-      "modality": "",
-      "model_type": "",
-      "context_length": 0,
+      "modality": "image",
+      "model_type": "Image",
+      "context_length": 8000,
       "input_usd_per_million": null,
       "output_usd_per_million": null,
       "cache_read_usd_per_million": null,
@@ -182,7 +182,7 @@
     },
     "glm-5.4": {
       "modality": "chat",
-      "model_type": "",
+      "model_type": "Text",
       "context_length": 1048576,
       "input_usd_per_million": 0.14,
       "output_usd_per_million": 0.44,
@@ -411,7 +411,7 @@
     },
     "hy4": {
       "modality": "chat",
-      "model_type": "",
+      "model_type": "Text",
       "context_length": 1048576,
       "input_usd_per_million": 0.3336,
       "output_usd_per_million": 1.0004,
@@ -531,7 +531,24 @@
     "lipsync-studio-1080p": {
       "modality": "video",
       "model_type": "Video",
-      "context_length": 0,
+      "context_length": 8000,
+      "input_usd_per_million": 0.16,
+      "output_usd_per_million": 0.16,
+      "cache_read_usd_per_million": 0.16,
+      "cache_write_usd_per_million": 0.16,
+      "input_vnd_per_million": 4160,
+      "output_vnd_per_million": 4160,
+      "cache_read_vnd_per_million": 4160,
+      "cache_write_vnd_per_million": null,
+      "supported_endpoints": [
+        "/v1/videos",
+        "/v1/videos/generations"
+      ]
+    },
+    "lipsync-studio-960p": {
+      "modality": "video",
+      "model_type": "Video",
+      "context_length": 8000,
       "input_usd_per_million": 0.16,
       "output_usd_per_million": 0.16,
       "cache_read_usd_per_million": 0.16,
@@ -597,6 +614,57 @@
         "/v1/responses"
       ]
     },
+    "minimax-h3-1080p": {
+      "modality": "video",
+      "model_type": "Video",
+      "context_length": 8000,
+      "input_usd_per_million": 204.25532,
+      "output_usd_per_million": 204.25532,
+      "cache_read_usd_per_million": 204.25532,
+      "cache_write_usd_per_million": 204.25532,
+      "input_vnd_per_million": 5310638,
+      "output_vnd_per_million": 5310638,
+      "cache_read_vnd_per_million": 5310638,
+      "cache_write_vnd_per_million": null,
+      "supported_endpoints": [
+        "/v1/videos",
+        "/v1/videos/generations"
+      ]
+    },
+    "minimax-h3-2k": {
+      "modality": "video",
+      "model_type": "Video",
+      "context_length": 8000,
+      "input_usd_per_million": 204.25532,
+      "output_usd_per_million": 204.25532,
+      "cache_read_usd_per_million": 204.25532,
+      "cache_write_usd_per_million": 204.25532,
+      "input_vnd_per_million": 5310638,
+      "output_vnd_per_million": 5310638,
+      "cache_read_vnd_per_million": 5310638,
+      "cache_write_vnd_per_million": null,
+      "supported_endpoints": [
+        "/v1/videos",
+        "/v1/videos/generations"
+      ]
+    },
+    "minimax-h3-768p": {
+      "modality": "video",
+      "model_type": "Video",
+      "context_length": 8000,
+      "input_usd_per_million": 204.25532,
+      "output_usd_per_million": 204.25532,
+      "cache_read_usd_per_million": 204.25532,
+      "cache_write_usd_per_million": 204.25532,
+      "input_vnd_per_million": 5310638,
+      "output_vnd_per_million": 5310638,
+      "cache_read_vnd_per_million": 5310638,
+      "cache_write_vnd_per_million": null,
+      "supported_endpoints": [
+        "/v1/videos",
+        "/v1/videos/generations"
+      ]
+    },
     "minimax-m3.1-flash": {
       "modality": "chat",
       "model_type": "Text",
@@ -617,7 +685,7 @@
     },
     "minimax-m4": {
       "modality": "chat",
-      "model_type": "",
+      "model_type": "Text",
       "context_length": 1048576,
       "input_usd_per_million": 0.288,
       "output_usd_per_million": 1.116,
@@ -634,9 +702,9 @@
       ]
     },
     "nano-banana-2": {
-      "modality": "",
-      "model_type": "",
-      "context_length": 0,
+      "modality": "image",
+      "model_type": "Image",
+      "context_length": 8000,
       "input_usd_per_million": null,
       "output_usd_per_million": null,
       "cache_read_usd_per_million": null,
@@ -668,9 +736,9 @@
       ]
     },
     "nano-banana-2.1": {
-      "modality": "",
-      "model_type": "",
-      "context_length": 0,
+      "modality": "image",
+      "model_type": "Image",
+      "context_length": 8000,
       "input_usd_per_million": null,
       "output_usd_per_million": null,
       "cache_read_usd_per_million": null,
@@ -685,9 +753,9 @@
       ]
     },
     "nano-banana-2.1-4k": {
-      "modality": "",
-      "model_type": "",
-      "context_length": 0,
+      "modality": "image",
+      "model_type": "Image",
+      "context_length": 8000,
       "input_usd_per_million": null,
       "output_usd_per_million": null,
       "cache_read_usd_per_million": null,
@@ -702,9 +770,9 @@
       ]
     },
     "nano-banana-pro": {
-      "modality": "",
-      "model_type": "",
-      "context_length": 0,
+      "modality": "image",
+      "model_type": "Image",
+      "context_length": 8000,
       "input_usd_per_million": null,
       "output_usd_per_million": null,
       "cache_read_usd_per_million": null,
@@ -736,6 +804,23 @@
       ]
     },
     "pixverse-v6-1080p": {
+      "modality": "video",
+      "model_type": "Video",
+      "context_length": 8000,
+      "input_usd_per_million": 0.1,
+      "output_usd_per_million": 0.1,
+      "cache_read_usd_per_million": 0.1,
+      "cache_write_usd_per_million": 0.1,
+      "input_vnd_per_million": 2600,
+      "output_vnd_per_million": 2600,
+      "cache_read_vnd_per_million": 2600,
+      "cache_write_vnd_per_million": null,
+      "supported_endpoints": [
+        "/v1/videos",
+        "/v1/videos/generations"
+      ]
+    },
+    "pixverse-v6-720p": {
       "modality": "video",
       "model_type": "Video",
       "context_length": 8000,
@@ -789,7 +874,7 @@
     },
     "qwen4-max": {
       "modality": "chat",
-      "model_type": "",
+      "model_type": "Text",
       "context_length": 1048576,
       "input_usd_per_million": 0.15,
       "output_usd_per_million": 0.45,
@@ -823,6 +908,40 @@
       ]
     },
     "seedance-2.0-fast-1080p": {
+      "modality": "video",
+      "model_type": "Video",
+      "context_length": 8000,
+      "input_usd_per_million": 0.12,
+      "output_usd_per_million": 0.12,
+      "cache_read_usd_per_million": 0.12,
+      "cache_write_usd_per_million": 0.12,
+      "input_vnd_per_million": 3120,
+      "output_vnd_per_million": 3120,
+      "cache_read_vnd_per_million": 3120,
+      "cache_write_vnd_per_million": null,
+      "supported_endpoints": [
+        "/v1/videos",
+        "/v1/videos/generations"
+      ]
+    },
+    "seedance-2.0-fast-480p": {
+      "modality": "video",
+      "model_type": "Video",
+      "context_length": 8000,
+      "input_usd_per_million": 0.12,
+      "output_usd_per_million": 0.12,
+      "cache_read_usd_per_million": 0.12,
+      "cache_write_usd_per_million": 0.12,
+      "input_vnd_per_million": 3120,
+      "output_vnd_per_million": 3120,
+      "cache_read_vnd_per_million": 3120,
+      "cache_write_vnd_per_million": null,
+      "supported_endpoints": [
+        "/v1/videos",
+        "/v1/videos/generations"
+      ]
+    },
+    "seedance-2.0-fast-720p": {
       "modality": "video",
       "model_type": "Video",
       "context_length": 8000,
@@ -942,7 +1061,7 @@
     "xmusic-plus": {
       "modality": "audio",
       "model_type": "Music",
-      "context_length": 0,
+      "context_length": 8000,
       "input_usd_per_million": 0.001284,
       "output_usd_per_million": 0.001284,
       "cache_read_usd_per_million": 0.001284,
@@ -958,7 +1077,7 @@
     "xmusic-pro": {
       "modality": "audio",
       "model_type": "Music",
-      "context_length": 0,
+      "context_length": 8000,
       "input_usd_per_million": 0.005128,
       "output_usd_per_million": 0.005128,
       "cache_read_usd_per_million": 0.005128,
@@ -974,12 +1093,12 @@
     "xvoice-plus": {
       "modality": "audio",
       "model_type": "Audio",
-      "context_length": 0,
-      "input_usd_per_million": 23.076923,
+      "context_length": 8000,
+      "input_usd_per_million": 0.06,
       "output_usd_per_million": 0.06,
       "cache_read_usd_per_million": 0.06,
       "cache_write_usd_per_million": 0.06,
-      "input_vnd_per_million": 600000,
+      "input_vnd_per_million": 1560,
       "output_vnd_per_million": 1560,
       "cache_read_vnd_per_million": 1560,
       "cache_write_vnd_per_million": null,
@@ -990,12 +1109,12 @@
     "xvoice-pro": {
       "modality": "audio",
       "model_type": "Audio",
-      "context_length": 0,
-      "input_usd_per_million": 969.230769,
+      "context_length": 8000,
+      "input_usd_per_million": 0.16,
       "output_usd_per_million": 0.16,
       "cache_read_usd_per_million": 0.16,
       "cache_write_usd_per_million": 0.16,
-      "input_vnd_per_million": 25200000,
+      "input_vnd_per_million": 4160,
       "output_vnd_per_million": 4160,
       "cache_read_vnd_per_million": 4160,
       "cache_write_vnd_per_million": null,
@@ -1006,12 +1125,12 @@
     "xvoice-pro-flash": {
       "modality": "audio",
       "model_type": "Audio",
-      "context_length": 0,
-      "input_usd_per_million": 492.307692,
+      "context_length": 8000,
+      "input_usd_per_million": 0.08,
       "output_usd_per_million": 0.08,
       "cache_read_usd_per_million": 0.08,
       "cache_write_usd_per_million": 0.08,
-      "input_vnd_per_million": 12800000,
+      "input_vnd_per_million": 2080,
       "output_vnd_per_million": 2080,
       "cache_read_vnd_per_million": 2080,
       "cache_write_vnd_per_million": null,
@@ -1022,12 +1141,12 @@
     "xvoice-standard": {
       "modality": "audio",
       "model_type": "Audio",
-      "context_length": 0,
-      "input_usd_per_million": 4.615385,
+      "context_length": 8000,
+      "input_usd_per_million": 0.03,
       "output_usd_per_million": 0.03,
       "cache_read_usd_per_million": 0.03,
       "cache_write_usd_per_million": 0.03,
-      "input_vnd_per_million": 120000,
+      "input_vnd_per_million": 780,
       "output_vnd_per_million": 780,
       "cache_read_vnd_per_million": 780,
       "cache_write_vnd_per_million": null,
