@@ -64,7 +64,7 @@ Select `text-embedding-3-small` or `text-embedding-3-large` in your Dify Knowled
 **Billing Model:** Self-serve Pay-As-You-Go starting from ~$1 USD (`1 credit = 1,000 VND`), no monthly lock-in, 100% auto-refund on upstream error.  
 **Daily Free Token:** Daily check-in at https://x-apikey.com/free-token unlocks quota for `deepseek-v4.1-flash-1017` & `hy4-flash` (100 requests/day, 3,000,000 tokens/model/day, resets 00:00 UTC+7; invite bonus +50 requests and +2,000,000 tokens per successful invite).
 
-### Predefined LLM Models (21)
+### Predefined LLM Models (24)
 
 | Model ID | Context | Input ($/1M) | Output ($/1M) | Cache Read ($/1M) | Input (VND/1M) | Output (VND/1M) |
 | :--- | ---: | ---: | ---: | ---: | ---: | ---: |
@@ -81,10 +81,13 @@ Select `text-embedding-3-small` or `text-embedding-3-large` in your Dify Knowled
 | `deepseek-v4-pro` | 1,048,576 | $0.33 | $0.99 | $0.011 | 8,580 | 25,740 |
 | `deepseek-v4-pro-0813` | 1,048,576 | $0.33 | $0.99 | $0.011 | 8,580 | 25,740 |
 | `deepseek-v4.1-flash-1214` | 1,048,576 | $0.03 | $0.12 | $0.0006 | 780 | 3,120 |
+| `deepseek-v4.1-flash-1214-jb` | 1,048,576 | $0.036 | $0.144 | $0.0007 | 936 | 3,744 |
 | `deepseek-v4.1-flash-1214-uncensored` | 1,048,576 | $0.3 | $1.2 | $0.006 | 7,800 | 31,200 |
 | `deepseek-v4.1-flash-uncensored` | 1,048,576 | $0.44 | $1.32 | $0.014 | 11,440 | 34,320 |
-| `glm-5.4` | 1,048,576 | $0.42 | $1.32 | $0.078 | 10,920 | 34,320 |
+| `glm-5.4` | 1,048,576 | $0.35 | $1.1 | $0.065 | 9,100 | 28,600 |
+| `gpt-6.1-sol-jb` | 1,048,576 | $0.13 | $0.65 | $0.0065 | 3,380 | 16,900 |
 | `gpt-6.3-astra` | 1,048,576 | $0.32 | $1.6 | $0.016 | 8,320 | 41,600 |
+| `gpt-6.3-astra-jb` | 1,048,576 | $0.35 | $1.76 | $0.0176 | 9,100 | 45,760 |
 | `kimi-k3.1-pro` | 1,048,576 | $0.6 | $3 | $0.06 | 15,600 | 78,000 |
 | `kimi-k3.2-flash` | 1,048,576 | $0.09 | $0.36 | $0.0018 | 2,340 | 9,360 |
 | `minimax-m4` | 1,048,576 | $0.32 | $1.24 | $0.02 | 8,320 | 32,240 |

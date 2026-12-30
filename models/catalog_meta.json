@@ -75,6 +75,24 @@
         "/v1/responses"
       ]
     },
+    "deepseek-v4.1-flash-1214-jb": {
+      "modality": "chat",
+      "model_type": "",
+      "context_length": 1048576,
+      "input_usd_per_million": 0.036,
+      "output_usd_per_million": 0.144,
+      "cache_read_usd_per_million": 0.00072,
+      "cache_write_usd_per_million": 0,
+      "input_vnd_per_million": 936,
+      "output_vnd_per_million": 3744,
+      "cache_read_vnd_per_million": 19,
+      "cache_write_vnd_per_million": null,
+      "supported_endpoints": [
+        "/v1/chat/completions",
+        "/v1/messages",
+        "/v1/responses"
+      ]
+    },
     "deepseek-v4.1-flash-1214-uncensored": {
       "modality": "chat",
       "model_type": "Text",
@@ -167,13 +185,13 @@
       "modality": "chat",
       "model_type": "Text",
       "context_length": 1048576,
-      "input_usd_per_million": 0.42,
-      "output_usd_per_million": 1.32,
-      "cache_read_usd_per_million": 0.078,
+      "input_usd_per_million": 0.35,
+      "output_usd_per_million": 1.1,
+      "cache_read_usd_per_million": 0.065,
       "cache_write_usd_per_million": 0,
-      "input_vnd_per_million": 10920,
-      "output_vnd_per_million": 34320,
-      "cache_read_vnd_per_million": 2028,
+      "input_vnd_per_million": 9100,
+      "output_vnd_per_million": 28600,
+      "cache_read_vnd_per_million": 1690,
       "cache_write_vnd_per_million": null,
       "supported_endpoints": [
         "/v1/chat/completions",
@@ -303,6 +321,24 @@
         "/v1/responses"
       ]
     },
+    "gpt-6.1-sol-jb": {
+      "modality": "chat",
+      "model_type": "",
+      "context_length": 1048576,
+      "input_usd_per_million": 0.13,
+      "output_usd_per_million": 0.65,
+      "cache_read_usd_per_million": 0.0065,
+      "cache_write_usd_per_million": 0,
+      "input_vnd_per_million": 3380,
+      "output_vnd_per_million": 16900,
+      "cache_read_vnd_per_million": 169,
+      "cache_write_vnd_per_million": null,
+      "supported_endpoints": [
+        "/v1/chat/completions",
+        "/v1/messages",
+        "/v1/responses"
+      ]
+    },
     "gpt-6.1-terra": {
       "modality": "chat",
       "model_type": "Text",
@@ -368,6 +404,24 @@
       "input_vnd_per_million": 8320,
       "output_vnd_per_million": 41600,
       "cache_read_vnd_per_million": 416,
+      "cache_write_vnd_per_million": null,
+      "supported_endpoints": [
+        "/v1/chat/completions",
+        "/v1/messages",
+        "/v1/responses"
+      ]
+    },
+    "gpt-6.3-astra-jb": {
+      "modality": "chat",
+      "model_type": "",
+      "context_length": 1048576,
+      "input_usd_per_million": 0.35,
+      "output_usd_per_million": 1.76,
+      "cache_read_usd_per_million": 0.0176,
+      "cache_write_usd_per_million": 0.44,
+      "input_vnd_per_million": 9100,
+      "output_vnd_per_million": 45760,
+      "cache_read_vnd_per_million": 458,
       "cache_write_vnd_per_million": null,
       "supported_endpoints": [
         "/v1/chat/completions",

@@ -56,9 +56,12 @@ parameter_rules:
   - deepseek-v4-pro
   - deepseek-v4-pro-0813
   - deepseek-v4.1-flash-1214
+  - deepseek-v4.1-flash-1214-jb
   - deepseek-v4.1-flash-1214-uncensored
   - deepseek-v4.1-flash-uncensored
+  - gpt-6.1-sol-jb
   - gpt-6.3-astra
+  - gpt-6.3-astra-jb
   - kimi-k3.1-pro
   - kimi-k3.2-flash
   - minimax-m4
@@ -75,7 +78,7 @@ parameter_rules:
   min: 0
   max: 3
 pricing:
-  input: '0.42'
-  output: '1.32'
+  input: '0.35'
+  output: '1.1'
   unit: '0.000001'
   currency: USD
