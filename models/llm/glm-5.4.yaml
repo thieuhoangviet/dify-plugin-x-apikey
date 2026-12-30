@@ -59,6 +59,9 @@ parameter_rules:
   - deepseek-v4.1-flash-1214-jb
   - deepseek-v4.1-flash-1214-uncensored
   - deepseek-v4.1-flash-uncensored
+  - glm-5.3
+  - glm-5.3-flash-jb
+  - glm-5.4-jb
   - gpt-6.1-sol-jb
   - gpt-6.3-astra
   - gpt-6.3-astra-jb

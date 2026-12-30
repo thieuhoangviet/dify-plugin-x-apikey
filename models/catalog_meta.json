@@ -163,6 +163,24 @@
         "/v1/images/edits"
       ]
     },
+    "glm-5.3": {
+      "modality": "chat",
+      "model_type": "",
+      "context_length": 1048576,
+      "input_usd_per_million": 0.28,
+      "output_usd_per_million": 0.88,
+      "cache_read_usd_per_million": 0.052,
+      "cache_write_usd_per_million": 0,
+      "input_vnd_per_million": 7280,
+      "output_vnd_per_million": 22880,
+      "cache_read_vnd_per_million": 1352,
+      "cache_write_vnd_per_million": null,
+      "supported_endpoints": [
+        "/v1/chat/completions",
+        "/v1/messages",
+        "/v1/responses"
+      ]
+    },
     "glm-5.3-flash": {
       "modality": "chat",
       "model_type": "Text",
@@ -181,9 +199,45 @@
         "/v1/responses"
       ]
     },
+    "glm-5.3-flash-jb": {
+      "modality": "chat",
+      "model_type": "",
+      "context_length": 1048576,
+      "input_usd_per_million": 0.045,
+      "output_usd_per_million": 0.18,
+      "cache_read_usd_per_million": 0.009,
+      "cache_write_usd_per_million": 0,
+      "input_vnd_per_million": 1170,
+      "output_vnd_per_million": 4680,
+      "cache_read_vnd_per_million": 234,
+      "cache_write_vnd_per_million": null,
+      "supported_endpoints": [
+        "/v1/chat/completions",
+        "/v1/messages",
+        "/v1/responses"
+      ]
+    },
     "glm-5.4": {
       "modality": "chat",
       "model_type": "Text",
+      "context_length": 1048576,
+      "input_usd_per_million": 0.35,
+      "output_usd_per_million": 1.1,
+      "cache_read_usd_per_million": 0.065,
+      "cache_write_usd_per_million": 0,
+      "input_vnd_per_million": 9100,
+      "output_vnd_per_million": 28600,
+      "cache_read_vnd_per_million": 1690,
+      "cache_write_vnd_per_million": null,
+      "supported_endpoints": [
+        "/v1/chat/completions",
+        "/v1/messages",
+        "/v1/responses"
+      ]
+    },
+    "glm-5.4-jb": {
+      "modality": "chat",
+      "model_type": "",
       "context_length": 1048576,
       "input_usd_per_million": 0.35,
       "output_usd_per_million": 1.1,
