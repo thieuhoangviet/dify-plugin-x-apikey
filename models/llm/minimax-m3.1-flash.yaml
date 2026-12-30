@@ -52,7 +52,6 @@ parameter_rules:
   - gpt-6-astra
   - glm-5.3-flash
   - qwen3.8-flash
-  - hy4-flash
   - deepseek-v4-pro
   - deepseek-v4-pro-0813
   - deepseek-v4.1-flash-1214
@@ -60,8 +59,8 @@ parameter_rules:
   - deepseek-v4.1-flash-uncensored
   - glm-5.4
   - gpt-6.3-astra
-  - hy4
-  - mimo-v2.6-pro
+  - kimi-k3.1-pro
+  - kimi-k3.2-flash
   - minimax-m4
   - qwen4-max
 - name: max_retries

@@ -43,13 +43,13 @@
       "modality": "chat",
       "model_type": "Text",
       "context_length": 1048576,
-      "input_usd_per_million": 0.06,
-      "output_usd_per_million": 0.24,
-      "cache_read_usd_per_million": 0.0012,
+      "input_usd_per_million": 0.03,
+      "output_usd_per_million": 0.12,
+      "cache_read_usd_per_million": 0.0006,
       "cache_write_usd_per_million": 0,
-      "input_vnd_per_million": 1560,
-      "output_vnd_per_million": 6240,
-      "cache_read_vnd_per_million": 31,
+      "input_vnd_per_million": 780,
+      "output_vnd_per_million": 3120,
+      "cache_read_vnd_per_million": 16,
       "cache_write_vnd_per_million": null,
       "supported_endpoints": [
         "/v1/chat/completions",
@@ -61,13 +61,13 @@
       "modality": "chat",
       "model_type": "Text",
       "context_length": 1048576,
-      "input_usd_per_million": 0.06,
-      "output_usd_per_million": 0.24,
-      "cache_read_usd_per_million": 0.0012,
+      "input_usd_per_million": 0.03,
+      "output_usd_per_million": 0.12,
+      "cache_read_usd_per_million": 0.0006,
       "cache_write_usd_per_million": 0,
-      "input_vnd_per_million": 1560,
-      "output_vnd_per_million": 6240,
-      "cache_read_vnd_per_million": 31,
+      "input_vnd_per_million": 780,
+      "output_vnd_per_million": 3120,
+      "cache_read_vnd_per_million": 16,
       "cache_write_vnd_per_million": null,
       "supported_endpoints": [
         "/v1/chat/completions",
@@ -145,34 +145,17 @@
         "/v1/images/edits"
       ]
     },
-    "gemini-3.1-flash-image": {
-      "modality": "image",
-      "model_type": "Image",
-      "context_length": 8000,
-      "input_usd_per_million": null,
-      "output_usd_per_million": null,
-      "cache_read_usd_per_million": null,
-      "cache_write_usd_per_million": null,
-      "input_vnd_per_million": 0,
-      "output_vnd_per_million": 0,
-      "cache_read_vnd_per_million": 0,
-      "cache_write_vnd_per_million": null,
-      "supported_endpoints": [
-        "/v1/images/generations",
-        "/v1/images/edits"
-      ]
-    },
     "glm-5.3-flash": {
       "modality": "chat",
       "model_type": "Text",
       "context_length": 1048576,
-      "input_usd_per_million": 0.036,
-      "output_usd_per_million": 0.12,
-      "cache_read_usd_per_million": 0.0072,
+      "input_usd_per_million": 0.045,
+      "output_usd_per_million": 0.18,
+      "cache_read_usd_per_million": 0.009,
       "cache_write_usd_per_million": 0,
-      "input_vnd_per_million": 936,
-      "output_vnd_per_million": 3120,
-      "cache_read_vnd_per_million": 187,
+      "input_vnd_per_million": 1170,
+      "output_vnd_per_million": 4680,
+      "cache_read_vnd_per_million": 234,
       "cache_write_vnd_per_million": null,
       "supported_endpoints": [
         "/v1/chat/completions",
@@ -184,13 +167,13 @@
       "modality": "chat",
       "model_type": "Text",
       "context_length": 1048576,
-      "input_usd_per_million": 0.14,
-      "output_usd_per_million": 0.44,
-      "cache_read_usd_per_million": 0.026,
+      "input_usd_per_million": 0.42,
+      "output_usd_per_million": 1.32,
+      "cache_read_usd_per_million": 0.078,
       "cache_write_usd_per_million": 0,
-      "input_vnd_per_million": 3640,
-      "output_vnd_per_million": 11440,
-      "cache_read_vnd_per_million": 676,
+      "input_vnd_per_million": 10920,
+      "output_vnd_per_million": 34320,
+      "cache_read_vnd_per_million": 2028,
       "cache_write_vnd_per_million": null,
       "supported_endpoints": [
         "/v1/chat/completions",
@@ -409,42 +392,6 @@
         "/v1/videos/generations"
       ]
     },
-    "hy4": {
-      "modality": "chat",
-      "model_type": "Text",
-      "context_length": 1048576,
-      "input_usd_per_million": 0.3336,
-      "output_usd_per_million": 1.0004,
-      "cache_read_usd_per_million": 0.0168,
-      "cache_write_usd_per_million": 0.417,
-      "input_vnd_per_million": 8674,
-      "output_vnd_per_million": 26010,
-      "cache_read_vnd_per_million": 437,
-      "cache_write_vnd_per_million": null,
-      "supported_endpoints": [
-        "/v1/chat/completions",
-        "/v1/messages",
-        "/v1/responses"
-      ]
-    },
-    "hy4-flash": {
-      "modality": "chat",
-      "model_type": "Text",
-      "context_length": 1048576,
-      "input_usd_per_million": 0.014,
-      "output_usd_per_million": 0.0562,
-      "cache_read_usd_per_million": 0.0006,
-      "cache_write_usd_per_million": 0,
-      "input_vnd_per_million": 364,
-      "output_vnd_per_million": 1461,
-      "cache_read_vnd_per_million": 16,
-      "cache_write_vnd_per_million": null,
-      "supported_endpoints": [
-        "/v1/chat/completions",
-        "/v1/messages",
-        "/v1/responses"
-      ]
-    },
     "jev-1.13": {
       "modality": "decisions",
       "model_type": "Decisions",
@@ -477,6 +424,22 @@
         "/v1/systemone"
       ]
     },
+    "jev-1.16": {
+      "modality": "",
+      "model_type": "",
+      "context_length": 0,
+      "input_usd_per_million": 0.042,
+      "output_usd_per_million": 0,
+      "cache_read_usd_per_million": 0,
+      "cache_write_usd_per_million": 0,
+      "input_vnd_per_million": 1092,
+      "output_vnd_per_million": 0,
+      "cache_read_vnd_per_million": 0,
+      "cache_write_vnd_per_million": null,
+      "supported_endpoints": [
+        "/v1/systemone"
+      ]
+    },
     "jimeng-4.6-4k": {
       "modality": "image",
       "model_type": "Image",
@@ -492,6 +455,42 @@
       "supported_endpoints": [
         "/v1/images/generations",
         "/v1/images/edits"
+      ]
+    },
+    "kimi-k3.1-pro": {
+      "modality": "chat",
+      "model_type": "",
+      "context_length": 1048576,
+      "input_usd_per_million": 0.6,
+      "output_usd_per_million": 3,
+      "cache_read_usd_per_million": 0.06,
+      "cache_write_usd_per_million": 0,
+      "input_vnd_per_million": 15600,
+      "output_vnd_per_million": 78000,
+      "cache_read_vnd_per_million": 1560,
+      "cache_write_vnd_per_million": null,
+      "supported_endpoints": [
+        "/v1/chat/completions",
+        "/v1/messages",
+        "/v1/responses"
+      ]
+    },
+    "kimi-k3.2-flash": {
+      "modality": "chat",
+      "model_type": "",
+      "context_length": 1048576,
+      "input_usd_per_million": 0.09,
+      "output_usd_per_million": 0.36,
+      "cache_read_usd_per_million": 0.0018,
+      "cache_write_usd_per_million": 0,
+      "input_vnd_per_million": 2340,
+      "output_vnd_per_million": 9360,
+      "cache_read_vnd_per_million": 47,
+      "cache_write_vnd_per_million": null,
+      "supported_endpoints": [
+        "/v1/chat/completions",
+        "/v1/messages",
+        "/v1/responses"
       ]
     },
     "kling-o1-1080p": {
@@ -596,24 +595,6 @@
         "/v1/videos/generations"
       ]
     },
-    "mimo-v2.6-pro": {
-      "modality": "chat",
-      "model_type": "Text",
-      "context_length": 1048576,
-      "input_usd_per_million": 0.1305,
-      "output_usd_per_million": 0.261,
-      "cache_read_usd_per_million": 0.00108,
-      "cache_write_usd_per_million": 0,
-      "input_vnd_per_million": 3393,
-      "output_vnd_per_million": 6786,
-      "cache_read_vnd_per_million": 28,
-      "cache_write_vnd_per_million": null,
-      "supported_endpoints": [
-        "/v1/chat/completions",
-        "/v1/messages",
-        "/v1/responses"
-      ]
-    },
     "minimax-h3-1080p": {
       "modality": "video",
       "model_type": "Video",
@@ -687,120 +668,18 @@
       "modality": "chat",
       "model_type": "Text",
       "context_length": 1048576,
-      "input_usd_per_million": 0.288,
-      "output_usd_per_million": 1.116,
-      "cache_read_usd_per_million": 0.18,
+      "input_usd_per_million": 0.32,
+      "output_usd_per_million": 1.24,
+      "cache_read_usd_per_million": 0.02,
       "cache_write_usd_per_million": 0,
-      "input_vnd_per_million": 7488,
-      "output_vnd_per_million": 29016,
-      "cache_read_vnd_per_million": 4680,
+      "input_vnd_per_million": 8320,
+      "output_vnd_per_million": 32240,
+      "cache_read_vnd_per_million": 520,
       "cache_write_vnd_per_million": null,
       "supported_endpoints": [
         "/v1/chat/completions",
         "/v1/messages",
         "/v1/responses"
-      ]
-    },
-    "nano-banana-2": {
-      "modality": "image",
-      "model_type": "Image",
-      "context_length": 8000,
-      "input_usd_per_million": null,
-      "output_usd_per_million": null,
-      "cache_read_usd_per_million": null,
-      "cache_write_usd_per_million": null,
-      "input_vnd_per_million": 0,
-      "output_vnd_per_million": 0,
-      "cache_read_vnd_per_million": 0,
-      "cache_write_vnd_per_million": null,
-      "supported_endpoints": [
-        "/v1/images/generations",
-        "/v1/images/edits"
-      ]
-    },
-    "nano-banana-2-4k": {
-      "modality": "image",
-      "model_type": "Image",
-      "context_length": 8000,
-      "input_usd_per_million": null,
-      "output_usd_per_million": null,
-      "cache_read_usd_per_million": null,
-      "cache_write_usd_per_million": null,
-      "input_vnd_per_million": 0,
-      "output_vnd_per_million": 0,
-      "cache_read_vnd_per_million": 0,
-      "cache_write_vnd_per_million": null,
-      "supported_endpoints": [
-        "/v1/images/generations",
-        "/v1/images/edits"
-      ]
-    },
-    "nano-banana-2.1": {
-      "modality": "image",
-      "model_type": "Image",
-      "context_length": 8000,
-      "input_usd_per_million": null,
-      "output_usd_per_million": null,
-      "cache_read_usd_per_million": null,
-      "cache_write_usd_per_million": null,
-      "input_vnd_per_million": 0,
-      "output_vnd_per_million": 0,
-      "cache_read_vnd_per_million": 0,
-      "cache_write_vnd_per_million": null,
-      "supported_endpoints": [
-        "/v1/images/generations",
-        "/v1/images/edits"
-      ]
-    },
-    "nano-banana-2.1-4k": {
-      "modality": "image",
-      "model_type": "Image",
-      "context_length": 8000,
-      "input_usd_per_million": null,
-      "output_usd_per_million": null,
-      "cache_read_usd_per_million": null,
-      "cache_write_usd_per_million": null,
-      "input_vnd_per_million": 0,
-      "output_vnd_per_million": 0,
-      "cache_read_vnd_per_million": 0,
-      "cache_write_vnd_per_million": null,
-      "supported_endpoints": [
-        "/v1/images/generations",
-        "/v1/images/edits"
-      ]
-    },
-    "nano-banana-pro": {
-      "modality": "image",
-      "model_type": "Image",
-      "context_length": 8000,
-      "input_usd_per_million": null,
-      "output_usd_per_million": null,
-      "cache_read_usd_per_million": null,
-      "cache_write_usd_per_million": null,
-      "input_vnd_per_million": 0,
-      "output_vnd_per_million": 0,
-      "cache_read_vnd_per_million": 0,
-      "cache_write_vnd_per_million": null,
-      "supported_endpoints": [
-        "/v1/images/generations",
-        "/v1/images/edits"
-      ]
-    },
-    "nano-banana-pro-4k": {
-      "modality": "image",
-      "model_type": "Image",
-      "context_length": 8000,
-      "input_usd_per_million": null,
-      "output_usd_per_million": null,
-      "cache_read_usd_per_million": null,
-      "cache_write_usd_per_million": null,
-      "input_vnd_per_million": 0,
-      "output_vnd_per_million": 0,
-      "cache_read_vnd_per_million": 0,
-      "cache_write_vnd_per_million": null,
-      "supported_endpoints": [
-        "/v1/images/generations",
-        "/v1/images/edits"
       ]
     },
     "pixverse-v6-1080p": {
@@ -876,13 +755,13 @@
       "modality": "chat",
       "model_type": "Text",
       "context_length": 1048576,
-      "input_usd_per_million": 0.15,
-      "output_usd_per_million": 0.45,
-      "cache_read_usd_per_million": 0.0075,
-      "cache_write_usd_per_million": 0.1875,
-      "input_vnd_per_million": 3900,
-      "output_vnd_per_million": 11700,
-      "cache_read_vnd_per_million": 195,
+      "input_usd_per_million": 0.45,
+      "output_usd_per_million": 1.35,
+      "cache_read_usd_per_million": 0.0225,
+      "cache_write_usd_per_million": 0,
+      "input_vnd_per_million": 11700,
+      "output_vnd_per_million": 35100,
+      "cache_read_vnd_per_million": 585,
       "cache_write_vnd_per_million": null,
       "supported_endpoints": [
         "/v1/chat/completions",

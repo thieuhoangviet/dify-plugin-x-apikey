@@ -1,6 +1,6 @@
-model: hy4
+model: kimi-k3.2-flash
 label:
-  en_US: HY4
+  en_US: kimi k3.2 Flash
 model_type: llm
 features:
 - agent-thought
@@ -53,7 +53,6 @@ parameter_rules:
   - glm-5.3-flash
   - qwen3.8-flash
   - minimax-m3.1-flash
-  - hy4-flash
   - deepseek-v4-pro
   - deepseek-v4-pro-0813
   - deepseek-v4.1-flash-1214
@@ -61,7 +60,7 @@ parameter_rules:
   - deepseek-v4.1-flash-uncensored
   - glm-5.4
   - gpt-6.3-astra
-  - mimo-v2.6-pro
+  - kimi-k3.1-pro
   - minimax-m4
   - qwen4-max
 - name: max_retries
@@ -76,7 +75,7 @@ parameter_rules:
   min: 0
   max: 3
 pricing:
-  input: '0.3336'
-  output: '1.0004'
+  input: '0.09'
+  output: '0.36'
   unit: '0.000001'
   currency: USD
